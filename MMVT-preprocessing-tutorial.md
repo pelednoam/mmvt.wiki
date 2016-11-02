@@ -1,5 +1,3 @@
-# MMVT preprocessing tutorial
-
 Once you have run the setup script, open the terminal (or command line in Windows):
 
 For running the anatomy preprocessing, you’ll need FreeSurfer, which can be used  only on a Linux or Mac OS. If you are using Windows, you’ll need to run this step on another machine, or on a virtual one. You can download an ubuntu virtual machine that already includes FreeSurfer here.

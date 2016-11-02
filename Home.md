@@ -1,87 +1,109 @@
-# MMVT preprocessing tutorial
+<img src="misc/mmvt_logo.jpg" align="right" />
 
-Once you have run the setup script, open the terminal (or command line in Windows):
+The visualization and exploration of neuroimaging data is
+important for the analysis of anatomical and functional images and
+statistical parametric maps. While two-dimensional orthogonal views of
+neuroimaging data are used to display activity and statistical analysis,
+real three-dimensional (3d) depictions are helpful for showing the spatial
+distribution of a functional network, as well as its temporal evolution.
+For our best knowledge, currently there is no neuroimaging 3d tool which
+can visualize both MEG, fMRI and invasive electrodes (ECOG, depth
+electrodes, DBS,  etc.). Here we present the multi-modality
+visualization tool (MMVT). The tool was built for researchers who wish to
+have a better understanding of their neuroimaging anatomical and functional
+data. The true power of the tool is by visualizing and analyzing data from
+multi-modalities. MMVT is built as two separated modules: The first is
+implemented as an add-on in 'Blender”, an open-source 3d visualization
+software. The add-on is an interactive graphic interface which enable to
+visualize functional and statistical data (MEG and/or fMRI) on the cortex
+and subcortical surfaces, invasive electrodes activity and so on. The tool
+can also be used for a better 3d visualization of the anatomical data and
+the invasive electrodes locations. The other module is a standalone
+software, for importing and preprocessing. The users can select the data
+they want to import to Blender and how they want to process it. The module
+support many types of analyzed data, like FsFast (FreeSurfer Functional
+Analysis Stream) and SPM (Statistical Parametric Mapping) for fMRI, MNE (a
+software package for processing MEG and EEG) raw data for MEG and
+FieldTrip (MATLAB software toolbox for neuroimaging analysis) data
+structures for the invasive electrodes. The users can also reprocess raw
+data using a wrappers for FaFast and mne-python (a python package for
+sensor and source-space analysis of MEG and EEG data).
 
-For running the anatomy preprocessing, you’ll need FreeSurfer, which can be used  only on a Linux or Mac OS. If you are using Windows, you’ll need to run this step on another machine, or on a virtual one. You can download an ubuntu virtual machine that already includes FreeSurfer here.
+## Videos
 
+![Example](https://cloud.githubusercontent.com/assets/1643819/17341466/c1ac0548-58c2-11e6-9736-a85163f80521.gif "spatial and temporal ttest result of MEG activation")
+![Example](https://cloud.githubusercontent.com/assets/1643819/17341742/03e0af80-58c4-11e6-8587-125cde58e6b8.gif "MEG & Electrodes & Coherence")
 
-### Template Brains
-In case you don't need to work on a specific subject's brain, only on a template one (If your subject doesn't have MRI, or for group averaging for example), you can download [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) files from [here](https://drive.google.com/open?id=0BxstG-_3FEEyemlXeHFDNElvZjg)
-
-
-### Source the Freesurfer directory
-In case you do want to work on a specific subject's brain, you'll need to run the anatomy preprocessing script. 
-Parts of the script are using FreeSurfer commands, so first you'll need to download [FreeSurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall), the dev version (look for "Development Version").
-To source Freesurfer, you can:
-
-1. Do it manually every time you open a new terminal:
-Set the directory where FreeSurfer was installed as an environmental variable typing:
-`export FREESURFER_HOME=/usr/local/freesurfer`
-Then source the setup script typing:
-`source $FREESURFER_HOME/SetUpbreeSurfer.sh`
-
-2. Edit the .bashrc (if you use a bash shell) and setup an alias 
-Open the .bashrc file (or .cshrc, depends if you are using bash or csh) with a text editor:
-`gedit ~/.bashrc`
-Add these two lines
-`export FREESURFER_HOME=/usr/local/freesurfer`
-`alias alias_name="source $FREESURFER_HOME/SetUpFreeSurfer.sh"`
-Save the changes and start a new terminal. 
-Every time you start a new terminal and type alias_name it will automatically source FreeSurfer.
-
-
-### Anatomy preprocessing
-cd inside the folder where the mmvt code is (/home/user/code/mmvt for example). Make sure your python is 3.4 and above. You can check that by running the following command:
-`python src/which_python.py`
-Part of the anatomy preprocessing is using Matlab (If you don’t have Matlab, we are really sorry, we’ll migrate this code to python ASAP. Meantime, you can contact us and we’ll run this step for you). Before running the script, you need to make sure you can run matlab by running “matlab” in the command line. 
-
-Now you can run the anatomy preprocessing. Here we are using ‘subj01’ as the name for the subject, you should replace it with your own subject’s name:
-
-`python -m src.preproc.anatomy -s subj01`
-
-The default parcellation atlas is the FreeSurfer aparc.DKTatlas40 atlas. If you want to use a different atlas, like the Lausanne250 for example, make sure your local fsaverage has the annotation files. You can download Lausanne250 and Lausanne500 files here.
-
-`python -m src.preproc.anatomy -s subj01 -a atlas_name`
-
-In the MMVT_DATA folder, you’ll find the atlas.csv file. Make sure the atlas you are using is there. In this file, you’ll find the aparc, aparc2009 and aparc.DKTatlas40 FreeSurfer atlases, and the Lausanne125, Lausanne250 and Lausanne500 atlases. The first column is the atlas friendly name (dkt for aparc.DKTatlas40 for example), the second column is the atlas real name, and the third is the atlas’s description.
-
-If the FreeSurfer recon-all files aren’t placed locally, or you don’t want to write to this folder (in that case you should have chosen a different subject’s folder in the setup), you should add the --remote_subject_dir flag:
-
-`python -m src.preproc.anatomy -s subj01 -a atlas_name --remote_subject_dir /home/user/subjects/subj01`
-
-If you need to use ftp to reach the recon-all files, you should add the sftp, sftp_username and sftp_domain flags (you’ll be asked for the password in the command line):
-
-`python -m src.preproc.anatomy -s subj01 -a atlas_name --remote_subject_dir /home/user/subjects/subj01 --sftp 1 --sftp_username USERNAME --sftp_domain DOMAIN_NAME`
-
-You can also process multiple subjects at once by concatenating the subjects names with a comma (no spaces) :
-python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name
-
-If you wish to get the recon-all files from a remote directory, for more than one subject you should use the remote_subjects_dir instead of the remote_subject_dir:
-
-`python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name --remote_subjects_dir /home/user/subjects `
-
-Of Course, you can also use the sftp flags.
-
-**Troubleshoot**: If for some reason the connection or the data transfer fails rerun the command by adding the overwrite_fs_files flag to overwrite the files: 
-`python -m src.preproc.anatomy -s subj01 -a atlas_name --overwrite_fs_files 1`
-
-## Create the blend files
-After this step is completed you are now ready to create the subject’s blend file (the file you’ll open in Blender): 
-
-`python -m src.mmvt_addon.scripts.create_new_subject -s subj01 -a atlas_name`
-
-You can use the subjects flag instead of the s flag to create more than one Blend file:
-`python -m src.mmvt_addon.scripts.create_new_subject --subjects subj01,subj02,subj03 -a atlas_name`
+## Tutorials
+![Example](https://cloud.githubusercontent.com/assets/1643819/17341371/4d3505de-58c2-11e6-8bae-91165c573a07.gif "MEG-fMRI-electrodes example")
 
 
+## Installation
+- Download [Blender](https://www.blender.org/download/)
+- Download our latest code from github (git clone https://github.com/pelednoam/mmvt.git)
+- In case you want to reconstruct your own subjects, or view your data also in slices mode, you should install the dev version of [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall) (look for Development Version) . If you have access to the Martinos center cluster, you should just source the dev version: source /usr/local/freesurfer/nmr-dev-env
+- Run python -m src.setup from the project's code folder. You should use python 3.4 and above.
+- Create a script for running Bledner from the terminal (and also source Freesurfer if you've installed it). You can find examples in misc/launch_mmvt for Linux and Mac, and misc/mmvt.bat for windows
+
+The setup script will create a links folder in your code folder, where it’ll put links to the following folders:
+- subjects: A folder with several files from the FreeSurfer recon-all files. The preprocessing steps write to this folder, so it’s recommended not to use your recon-all folder, rather than creating another subjects folder,  and set the --remote_subject_dir flag to your original recon-all folder. The necessary files will be copied automatically. 
+- mmvt: The folder where you all the MMVT files are going to be stored. The blender files (*.blend) will be placed in the mmvt root folder. For each subject, a folder will be created (mmvt\subject_name), and the output of the preprocessing scripts will be stored in that folder.
+- blender: The folder where you downloaded Blender. The blender executable file supposes to be in this folder. This link is used when running the blender scripts (src.mmvt_addon.scripts) from the command line.
+- meg/eeg/fmri/electrodes: Where you are going to store the different data files. For the modalities you aren't going to use, just press cancel.
+
+After the installation, you'll enter the yet-not-documented territory. please contact us: npeled@mgh.harvard.edu or ohad.felsenstein@biu.ac.il
+
+The tool itself can run on windows, mac and linux. If you want to connect it to freeview, you'll need to run it only on freesurfer compatible os, meaning linux and mac.
+Also in the preprocessing tool there are few call to freesurfer, so mainly to create the anatomy files you'll need an os that supports freesurfer.
+Beside of that, you can use the tool also on windows.
+
+## Template brain
+To get started, download and extract [colin27](https://drive.google.com/file/d/0BxstG-_3FEEyM1JpVzlsVHVJVDg/view?usp=sharing) (SPM template brain) into your MMVT folder. Then, run Blender with the script you've created and open colin27.blend file. After that, hover with the mouse on the 3D brain panel, press "space", write "run MMVT addon" and press enter.
+
+## Contributors
+- Ohad Felsenstein (ohad.felsenstein@biu.ac.il)
+- Noam Peled (npeled@mgh.harvard.edu)
+
+## Acknowledgments
+This tool is being developed as part of the [Transform DBS project](https://transformdbs.partners.org/).
+It's sponsored by:
+- The U.S. Army Research Office and Defense Advanced Research Projects Agency under Cooperative Agreement Number W911NF-14-2-0045. 
+- The NCRR (S10RR014978) and NIH (S10RR031599,R01-NS069696, 5R01-NS060918, U01MH093765)
 
 
+## Licensing
 
+MMVT is **BSD-licenced** (3 clause):
 
+    This software is OSI Certified Open Source Software.
+    OSI Certified is a certification mark of the Open Source Initiative.
 
+    Copyright (c) 2016, authors of MMVT
+    All rights reserved.
 
- 
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are met:
 
+    * Redistributions of source code must retain the above copyright notice,
+      this list of conditions and the following disclaimer.
 
+    * Redistributions in binary form must reproduce the above copyright notice,
+      this list of conditions and the following disclaimer in the documentation
+      and/or other materials provided with the distribution.
 
+    * Neither the names of MMVT authors nor the names of any
+      contributors may be used to endorse or promote products derived from
+      this software without specific prior written permission.
 
+    **This software is provided by the copyright holders and contributors
+    "as is" and any express or implied warranties, including, but not
+    limited to, the implied warranties of merchantability and fitness for
+    a particular purpose are disclaimed. In no event shall the copyright
+    owner or contributors be liable for any direct, indirect, incidental,
+    special, exemplary, or consequential damages (including, but not
+    limited to, procurement of substitute goods or services; loss of use,
+    data, or profits; or business interruption) however caused and on any
+    theory of liability, whether in contract, strict liability, or tort
+    (including negligence or otherwise) arising in any way out of the use
+    of this software, even if advised of the possibility of such
+    damage.**

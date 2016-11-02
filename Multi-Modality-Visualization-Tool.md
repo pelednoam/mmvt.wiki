@@ -1,5 +1,3 @@
-<img src="misc/mmvt_logo.jpg" align="right" />
-
 The visualization and exploration of neuroimaging data is
 important for the analysis of anatomical and functional images and
 statistical parametric maps. While two-dimensional orthogonal views of

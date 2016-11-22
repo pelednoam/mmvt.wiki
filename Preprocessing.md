@@ -54,9 +54,9 @@ If you need to use ftp to reach the recon-all files, you should add the sftp, sf
 You can also process multiple subjects at once by concatenating the subjects names with a comma (no spaces) :
 python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name
 
-If you wish to get the recon-all files from a remote directory, for more than one subject you should use the remote_subjects_dir instead of the remote_subject_dir:
+If you wish to get the recon-all files from a remote directory, for more than one subject you should add the {subject} template to the remote_subject_dir (the apostrophes are needed because of the '{' special character):
 
-`python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name --remote_subjects_dir /home/user/subjects `
+`python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name --remote_subject_dir "/home/user/subjects/{subject}"`
 
 Of Course, you can also use the sftp flags.
 
@@ -79,6 +79,5 @@ You can use the subjects flag instead of the s flag to create more than one Blen
 
 
  
-
 
 

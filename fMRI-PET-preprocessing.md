@@ -12,6 +12,7 @@ You need to specify the task and the contrast name. You can also specify a contr
 `python -m src.preproc.fMRI -s subject-name -a atlas-name --contrast_name contrast-name -t task-name`
  `-f fmri_pipeline `
 
+The atlas-name is needed for the clustering step. The algorithm will find cortical clusters and calculate their intersections with the labels, according to the selected atlas.
 In case the recon-all files are in a remote directory, like in the [anatomy preprocessing]
 (https://github.com/pelednoam/mmvt/wiki/Anatomy-preprocessing), you can set the remote_subject_dir:
 
@@ -61,10 +62,13 @@ Now the volume file will be located in
 
 links/fMRI/task-name/subject-name/volume-name.{format}
 
-
 In case you wish to load PET data, you need to use the is_pet flag. Also, in PET raw data, you most probably don't want the colors to be calculated symmetrically, and the threshold should be set to a meaningful value, possibly zero:
 
-`python -m src.preproc.fMRI -s subject-name -a atlas-name --threshold 0 --symetric_colors 0 --is_pet 1`
+`python -m src.preproc.fMRI -s subject-name -a atlas-name  --volume_name volume-name -t task-name --threshold 0 --symetric_colors 0 --is_pet 1`
 
+### Loading SPM files
+If you have the recon-all files of your subject, you just need to use the same approach like in fMRI/PET raw data. In case you don't have the subject's MRI, you'll need to morph the result in SPM to the SPM template brain. Then, use [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) as your subject-name when calling to the fMRI preprocessing (you'll need to download colin27 first from [here](https://drive.google.com/open?id=0BxstG-_3FEEyemlXeHFDNElvZjg):
 
-Loading SPM files
+`python -m src.preproc.fMRI -s colin27 -a atlas-name`
+
+This is also true if you wish to load group averaging/comparison results. SPM will use its template brain for that, which is colin27.

@@ -72,3 +72,14 @@ If you have the recon-all files of your subject, you just need to use the same a
 `python -m src.preproc.fMRI -s colin27 -a atlas-name`
 
 This is also true if you wish to load group averaging/comparison results. SPM will use its template brain for that, which is colin27 (be sure you are using all the other flags which were described here).
+
+### Rendering fMRI/PET
+This section will be described more thoroughly in the MMVT addon documentation. For now, if you wish to render your data from the command prompt, you can run the following script:
+
+`python -m src.mmvt_addon.scripts.render_fmri_clusters -s subject_name -a atlas_name`
+
+The end result of this script is a split brain figure, with lateral and medial views:
+![lateral-and-medial-views](https://cloud.githubusercontent.com/assets/1643819/21019716/86685fa4-bd3f-11e6-87b1-3b88183aa225.png)
+This script will render the clusters for all the subject's contrast you've calculated. If you are using colin27, that will render all the clusters for all the results loaded to colin27. For example, if you used SPM to calculate the difference between several subjects and a control group, the contrasts will be the subjects names, and the script will render the results of all the comparisons.
+Also, by default, it'll render both the pial and half inflated brain, and both in white and black backgrounds.
+For more details, take a look in the scripts documentation.

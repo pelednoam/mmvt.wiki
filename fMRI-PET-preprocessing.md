@@ -71,4 +71,4 @@ If you have the recon-all files of your subject, you just need to use the same a
 
 `python -m src.preproc.fMRI -s colin27 -a atlas-name`
 
-This is also true if you wish to load group averaging/comparison results. SPM will use its template brain for that, which is colin27.
+This is also true if you wish to load group averaging/comparison results. SPM will use its template brain for that, which is colin27 (be sure you are using all the other flags which were described here).

@@ -77,7 +77,7 @@ If you wish to load group averaging/comparison results, you first need to conver
 
 Where results-name can be the subject's name in case of subject vs group comparison, or any other name you find suitable. After that, copy the nii file to colin27's fMRI results folder, which can be (as described above) in links/fMRI/colin27 or in links/fMRI/task-name/colin27 if you specify the task (using the -t flag). The file should be copied to the colin27 folder because, for group averaging/comparison, SPM uses its template brain, which is colin27. After that, you can load this file as described in the loading fMRI/PET raw data section. 
 
-### Rendering fMRI/PET
+### Rendering fMRI/PET clusters
 This section will be described more thoroughly in the MMVT addon documentation. For now, if you wish to render your data from the command prompt, you can run the following script:
 
 `python -m src.mmvt_addon.scripts.render_fmri_clusters -s subject_name -a atlas_name`

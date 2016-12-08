@@ -87,3 +87,4 @@ The end result of this script is a split brain figure, with lateral and medial v
 This script will render the clusters for all the subject's contrast you've calculated. If you are using colin27, that will render all the clusters for all the results loaded to colin27. For example, if you used SPM to calculate the difference between several subjects and a control group, the contrasts will be the subjects names, and the script will render the results of all the comparisons.
 Also, by default, it'll render both the pial and half inflated brain and both in white and black backgrounds.
 For more details, take a look at the script's documentation.
+If you are using a specific subject (not colin27), you'll need to create the medial and lateral viewes manually, and described in the rendering panel documentation.

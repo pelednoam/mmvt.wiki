@@ -71,7 +71,11 @@ If you have the recon-all files of your subject, you just need to use the same a
 
 `python -m src.preproc.fMRI -s colin27 -a atlas-name`
 
-This is also true if you wish to load group averaging/comparison results. SPM will use its template brain for that, which is colin27 (be sure you are using all the other flags which were described here).
+If you wish to load group averaging/comparison results, you first need to convert the SPM results to FreeSurfer format. In the SPM directory, you'll find spmT_0001.img and spmT_0001.hdr. In the command prompt, you'll need to run the following command (after sourcing FreeSurfer):
+
+`mri_convert spmT_0001.img results-name.nii`
+
+Where results-name can be the subject's name in case of subject vs group comparison, or any other name you find suitable. After that, copy the nii file to colin27's fMRI results folder, which can be (as described above) in links/fMRI/colin27 or in links/fMRI/task-name/colin27 if you specify the task (using the -t flag). The file should be copied to the colin27 folder because, for group averaging/comparison, SPM uses its template brain, which is colin27. After that, you can load this file as described in the loading fMRI/PET raw data section. 
 
 ### Rendering fMRI/PET
 This section will be described more thoroughly in the MMVT addon documentation. For now, if you wish to render your data from the command prompt, you can run the following script:
@@ -81,5 +85,5 @@ This section will be described more thoroughly in the MMVT addon documentation. 
 The end result of this script is a split brain figure, with lateral and medial views:
 ![lateral-and-medial-views](https://cloud.githubusercontent.com/assets/1643819/21019716/86685fa4-bd3f-11e6-87b1-3b88183aa225.png)
 This script will render the clusters for all the subject's contrast you've calculated. If you are using colin27, that will render all the clusters for all the results loaded to colin27. For example, if you used SPM to calculate the difference between several subjects and a control group, the contrasts will be the subjects names, and the script will render the results of all the comparisons.
-Also, by default, it'll render both the pial and half inflated brain, and both in white and black backgrounds.
-For more details, take a look in the scripts documentation.
+Also, by default, it'll render both the pial and half inflated brain and both in white and black backgrounds.
+For more details, take a look at the script's documentation.

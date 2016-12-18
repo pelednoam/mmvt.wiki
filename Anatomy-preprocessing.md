@@ -69,6 +69,7 @@ After this step is completed you are now ready to create the subject’s blend f
 `python -m src.mmvt_addon.scripts.create_new_subject -s subj01 -a atlas_name`
 
 You can use the subjects flag instead of the s flag to create more than one Blend file:
+
 `python -m src.mmvt_addon.scripts.create_new_subject --subjects subj01,subj02,subj03 -a atlas_name`
 
 

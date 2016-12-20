@@ -51,8 +51,11 @@ If you need to use ftp to reach the recon-all files, you should add the sftp, sf
 
 `python -m src.preproc.anatomy -s subj01 -a atlas_name --remote_subject_dir /home/user/subjects/subj01 --sftp 1 --sftp_username USERNAME --sftp_domain DOMAIN_NAME`
 
-You can also process multiple subjects at once by concatenating the subjects names with a comma (no spaces) :
-python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name
+You can also process multiple subjects at once by concatenating the subjects names with a comma (no spaces):
+
+`python -m src.preproc.anatomy -s subj01,subj02,subj03 -a atlas_name`
+
+**Warning**: If you wish to run the script on more than one subject, you shouldn't run the script in parallel (in more than one terminal). This issue will be fixed in the future.
 
 If you wish to get the recon-all files from a remote directory, for more than one subject you should add the {subject} template to the remote_subject_dir (the apostrophes are needed because of the '{' special character):
 

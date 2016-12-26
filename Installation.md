@@ -1,3 +1,5 @@
+If you are a windows user, [this](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide)is your tutorial.
+
 ### Installation steps:
 - Download [Blender](https://www.blender.org/download/)
 - Download our latest code from github (git clone https://github.com/pelednoam/mmvt.git)

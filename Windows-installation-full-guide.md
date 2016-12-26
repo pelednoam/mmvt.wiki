@@ -11,9 +11,9 @@
 ### The setup script steps:
 - Installation of all the necessary python libraries. 
 - If the script won't find the Blender installation, it'll ask you to locate it. 
-- Ask "Would you like to set default links to the MMVT's folders?". If you'll press "ok", the script will create all its folders under the mmvt_root folder. If you'll press "cancel", it will ask you where to create the following folders: 
-    - mmvt: The folder where you all the MMVT files are going to be stored. The blender files (*.blend) will be placed in this folder. For each subject, a folder will be created and the output of the preprocessing scripts will be stored in that folder.
-    - meg/eeg/fmri/electrodes: Where you are going to store the different data files. For the modalities you aren't going to use, just press cancel.
+- Ask "Would you like to set default links to the MMVT's folders?". If you'll press "ok", the script will create all its folders under the mmvt_root folder. If you'll press "cancel", it will ask you where to create the following folders (in brackets the folder's default name): 
+    - mmvt ("mmvt_blend"): The folder where you all the MMVT files are going to be stored. The blender files (*.blend) will be placed in this folder. For each subject, a folder will be created and the output of the preprocessing scripts will be stored in that folder.
+    - meg ("meg") / eeg ("eeg") / fMRI ("fMRI") / electrodes ("electrodes"): Where you are going to store the different data files. For the modalities you aren't going to use, just press cancel.
 - Copy the mmvt resources files
 - Install the mmvt addon in Blender
 

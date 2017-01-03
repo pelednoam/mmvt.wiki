@@ -1,5 +1,5 @@
 ### Installation steps:
-- Download and install [Blender](https://www.blender.org/download/).
+- Download and install [Blender](https://www.blender.org/download/) (2.78 and above).
 - If you don't have git installed, install it from [here](https://git-scm.com/download/win).
 - Create a folder named "mmvt_root".
 - Open the git application (Git CMD). From the command line, go to the mmvt_root folder, and clone the MMVT code:

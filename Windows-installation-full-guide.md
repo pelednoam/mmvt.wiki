@@ -4,7 +4,7 @@
 - Create a folder named "mmvt_root".
 - Open the git application (Git CMD). From the command line, go to the mmvt_root folder, and clone the MMVT code:
 `git clone https://github.com/pelednoam/mmvt.git`. A folder name "mmvt" will be created under the mmvt_root folder. We'll call it the mmvt-code folder.
-- Install [Anaconda](https://www.continuum.io/downloads), python 3.5 version.
+- Install [Anaconda](https://www.continuum.io/downloads) (recommended), python 3.5 version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Windows-Installation-without-Anaconda)
 - Open the "Anaconda Prompt" application. cd to the mmvt-code folder and run the mmvt setup:
 `python -m src.setup`.
 

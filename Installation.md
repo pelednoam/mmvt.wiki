@@ -9,7 +9,7 @@ If you are a windows user, [this](https://github.com/pelednoam/mmvt/wiki/Windows
 - Before running the mmvt setup, be sure that by typing 'python' in the terminal you are running python 3.4 and above. You can also create an alias to python 3
 - Run the mmvt setup from the project's code folder: `python -m src.setup` . You can let mmvt use the default settings, or set them manually (read the section [Setup settings](https://github.com/pelednoam/mmvt/wiki/Installation#setup-settings)). You'll always be able to change it afterward.
 
-- Create a script for running Blender from the terminal (and also source Freesurfer if you've installed it). You can find examples in misc/launch_mmvt for Linux and Mac, and misc/mmvt.bat for windows
+- Create a script for running Blender from the terminal (and also source Freesurfer if you've installed it). You can find examples in misc/launch_mmvt for Linux and Mac.
 
 ### Setup settings
 The setup script will create links to folders in your code folder, where it’ll put links to the following folders:

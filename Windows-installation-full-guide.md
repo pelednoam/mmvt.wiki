@@ -19,3 +19,8 @@
 - Create a script for running Blender from the terminal. You can find such a script in the mmvt-code/misc/mmvt.bat. 
 - Try to run it. If it works, just create a shortcut to this file. Place the shortcut on your Desktop, and change the icon to the icon located in mmvt-code/misc/bleder.ico.
 - If the bat file doesn't work, you'll need to change the location of blender.exe in the bat file. Don't change it in place. First, copy it to a different folder which isn't under mmvt-code folder, and only then creates the shortcut.
+
+### How to create the links manually
+In case you don't want to use the gui for selecting your folders, before running the setup, run this command:
+`python -m src.setup -f create_links_csv`
+That will create the skeleton for the links.csv file in the links folder. Edit it manually, and run the setup.

@@ -9,17 +9,17 @@ If you are a windows user, [this](https://github.com/pelednoam/mmvt/wiki/Windows
 - Before running the mmvt setup, be sure that by typing 'python' in the terminal you are running python 3.4 and above. You can also create an alias to python 3
 - Run the mmvt setup from the project's code folder: `python -m src.setup` . You can let mmvt use the default settings, or set them manually (read the section [Setup settings](https://github.com/pelednoam/mmvt/wiki/Installation#setup-settings)). You'll always be able to change it afterward.
 
+### The setup script steps:
+- Installation of all the necessary python libraries. 
+- If the script won't find the Blender installation, it'll ask you to locate it. 
+- Ask "Would you like to set default links to the MMVT's folders?". If you'll press "ok", the script will create all its folders under the mmvt_root folder. If you'll press "cancel", it will ask you where to create the following folders (in brackets the folder's default name): 
+    - mmvt ("mmvt_blend"): The folder where you all the MMVT files are going to be stored. The blender files (*.blend) will be placed in this folder. For each subject, a folder will be created and the output of the preprocessing scripts will be stored in that folder.
+    - meg ("meg") / eeg ("eeg") / fMRI ("fMRI") / electrodes ("electrodes"): Where you are going to store the different data files. For the modalities you aren't going to use, just press cancel.
+
+### After running the setup script
 - Create a script for running Blender from the terminal (and also source Freesurfer if you've installed it). You can find examples in misc/launch_mmvt for Linux and Mac.
 
-### Setup settings
-The setup script will create links to folders in your code folder, where it’ll put links to the following folders:
-- subjects: A folder with several files from the FreeSurfer recon-all files. The preprocessing steps write to this folder, so it’s recommended not to use your recon-all folder, rather than creating another subjects folder,  and set the --remote_subject_dir flag to your original recon-all folder. The necessary files will be copied automatically. 
-- mmvt: The folder where you all the MMVT files are going to be stored. The blender files (*.blend) will be placed in the mmvt root folder. For each subject, a folder will be created (mmvt\subject_name), and the output of the preprocessing scripts will be stored in that folder.
-- blender: The folder where you downloaded Blender. The blender executable file supposes to be in this folder. 
-- meg/eeg/fmri/electrodes: Where you are going to store the different data files. For the modalities you aren't going to use, just press cancel.
-
+### How to create the links manually
 In case you don't want to use the gui for selecting your folders, before running the setup, run this command:
-
 `python -m src.setup -f create_links_csv`
- 
 That will create the skeleton for the links.csv file in the links folder. Edit it manually, and run the setup.

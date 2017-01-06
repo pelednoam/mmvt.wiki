@@ -7,7 +7,7 @@ If you are a windows user, [this](https://github.com/pelednoam/mmvt/wiki/Windows
 - Install [Anaconda](https://www.continuum.io/downloads) (recommended), python 3.5 version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Linux-Mac-python-installation-without-Anaconda).
 - In case you want to reconstruct your own subjects or view your data also in slices mode, you should install the dev version of [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall) (look for Development Version). After that, source Freesurfer (if you have access to the Martinos center cluster, you should just source the dev version: source /usr/local/freesurfer/nmr-dev-env)
 - Before running the mmvt setup, be sure that by typing 'python' in the terminal you are running python 3.4 and above. You can also create an alias to python 3
-- Run the mmvt setup from the project's code folder: `python -m src.setup` . You can let mmvt use the default settings, or set them manually (read the section [Setup settings](https://github.com/pelednoam/mmvt/wiki/Installation#setup-settings)). You'll always be able to change it afterward.
+- Run the mmvt setup from the project's code folder: `python -m src.setup` 
 
 ### The setup script steps:
 - Installation of all the necessary python libraries. 

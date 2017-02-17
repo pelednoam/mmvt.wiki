@@ -16,7 +16,7 @@ The fMRI preprocessing creates two files, one for each hemisphere: labels_data_{
 
 `python -m src.preproc.connectivity -s subject-name -a atlas-name -f calc_lables_connectivity --connectivity_modality fmri --windows_length windows-length --windows_shift windows-shift`
 
-Where windows-length is the length of the windows, and windows-shift is the shift in each slide. The unit is the fMRI TR. For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, than the windows length will be 60s, and the windows shift 9s.
+Where windows-length is the length of the windows, and windows-shift is the shift in each slide. The unit is the fMRI TR. For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, then the length of the windows will be 60s, and the windows shift 9s.
 If you don't know the TR, you can user the FreeSurfer mri_info utility, or call this function:
 
 `python -m src.preproc.fMRI -s subject-name -f get_tr --fmri_fname fmri_fname`

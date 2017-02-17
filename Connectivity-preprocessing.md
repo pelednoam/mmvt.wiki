@@ -14,9 +14,9 @@ Second, process the output of the first step for creating the connectivity files
 ### fMRI connectivity processing
 The fMRI preprocessing creates two files, one for each hemisphere: labels_data_{atlas-name}{resting_state_measure}{hemi}.npz. The files are located in the links/mmvt_blend/subject-name/fmri folder. These npz files include two variables: data (labels_num x T), and names, the labels names. To load them and run a functional connectivity analysis, you should call the connectivity preprocessing module as the following:
 
-`python -m src.preproc.connectivity -s subject-name -a atlas-name -f calc_lables_connectivity --connectivity_modality fmri --windows_length windows-length --windows_shift windows-shift`
+`python -m src.preproc.connectivity -s subject-name -a atlas-name -f calc_lables_connectivity --connectivity_modality fmri --connectivity_method connectivity-method --windows_length windows-length --windows_shift windows-shift`
 
-Where windows-length is the length of the windows, and windows-shift is the shift in each slide. The unit is the fMRI TR. For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, then the length of the windows will be 60s, and the windows shift 9s.
+Where the connectivity-method is the method you want to use to calculate the functional connectivity. The methods that are supported are Pearson correlation (corr) and Phase Lag Index (pli).The calculation will be done using sliding windows, according to the window-length (the length of the windows) and window-shift (the shift in each slide). You can also calculate the Coefficient Variation of the values by concatenating 'cv' (using a comma) to the connectivity-method. The unit of the length and shift of the windows is the fMRI TR. For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, then the length of the windows will be 60s, and the windows shift 9s.
 If you don't know the TR, you can user the FreeSurfer mri_info utility, or call this function:
 
 `python -m src.preproc.fMRI -s subject-name -f get_tr --fmri_fname fmri_fname`

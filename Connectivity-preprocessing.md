@@ -7,7 +7,7 @@ First, you need to preprocess the given modality (fMRI/MEG/electrodes) input fil
 * Electrodes connectivity preprocessing (in progress)
 
 Second, process the output of the first step for creating the connectivity files necessary for display:
-* fMRI connectivity processing
+* [fMRI connectivity processing] (https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing#fmri-connectivity-processing)
 * MEG connectivity processing (in progress)
 * Electrodes connectivity processing (in progress)
 

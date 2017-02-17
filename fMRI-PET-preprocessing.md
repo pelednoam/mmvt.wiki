@@ -103,7 +103,7 @@ The default measure to calculate a time series for each label is just taking the
 `python -m src.preproc.fMRI -s subject-name -a atlas-name -f analyze_resting_state --fmri_file_template "{subject}\*{morph_to_subject}.{hemi}\*.{format}"  --morph_labels_to_subject fsaverage`
 
 The resting state analysis function will create two files, one for each hemisphere: labels_data_{atlas-name}_{resting_state_measure}_{hemi}.npz. The files are located in the links/mmvt_blend/subject-name/fmri folder. 
-This npz files include two variables: data (labels_num x T), and names, the labels names.
+These npz files include two variables: data (labels_num x T), and names, the labels names.
 
 If you wish to call this function in code, look at the function analyze_resting_state in src.preproc.examples.fMRI, or call it directly:
 

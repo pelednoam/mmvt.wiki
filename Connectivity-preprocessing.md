@@ -19,6 +19,6 @@ The fMRI preprocessing creates two files, one for each hemisphere: labels_data_{
 Where windows-length is the length of the windows, and windows-shift is the shift in each slide. The unit is the fMRI TR. For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, than the windows length will be 60s, and the windows shift 9s.
 If you don't know the TR, you can call this function:
 
-`python -m src.preproc.fMRI -s hc029 -f get_tr --fmri_fname fmri_fname`
+`python -m src.preproc.fMRI -s subject-name -f get_tr --fmri_fname fmri_fname`
 
 Where fmri_fname is your fMRI file's name, like subject-name.fsaverage.rh.nii.gz for example.The only two supported file types are nii.gz and mgz. If fmri-fname type is nii.gz, the code will convert it to mgz.

@@ -17,8 +17,7 @@ The consecutive steps are the following:
 4. The source is reconstructed for each window separately using the selected inverse method. The default is dSPM.
 5. For each label, according to the atlas-name (the default is aparc.DKTatlas40), the time course is extracted using the selected extract-mode (the default is mean_flip) 
 
+For example, you wish to calculate the resting state dynamics of 0.5s windows length in the alpha band, using [laus125](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0048121) as atlas, MNE as inverse method and calculate the pca-flip of each label:
 
-For example, you wish to calculate the resting state dynamics of 0.5s windows length in the alpha band:
-
-`python -m src.preproc.meg -s subject-name -a atlas-name -t rest -f rest_functions --l_freq 8 --h_freq 10 --windows_length 500 --windows_shift 100`
+`python -m src.preproc.meg -s subject-name -a laus125 -t rest -f rest_functions -i MNE --l_freq 8 --h_freq 10 --windows_length 500 --windows_shift 100 --extract_mode mean_flip`
 

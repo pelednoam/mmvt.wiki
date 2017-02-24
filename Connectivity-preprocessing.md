@@ -3,12 +3,12 @@ There are two preprocessing steps that are needed for creating the connectivity 
 First, you need to preprocess the given modality (fMRI/MEG/electrodes) input files. 
 
 * [fMRI connectivity preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#fmri-connectivity-preprocessing)
-* MEG connectivity preprocessing (in progress)
+* [MEG connectivity preprocessing] (https://github.com/pelednoam/mmvt/wiki/MEG-preprocessing#resting-state-preprocessing)
 * Electrodes connectivity preprocessing (in progress)
 
 Second, process the output of the first step for creating the connectivity files necessary for display:
 * [fMRI connectivity processing] (https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing#fmri-connectivity-processing)
-* MEG connectivity processing (in progress)
+* [MEG connectivity processing] (https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing#meg-connectivity-processing)
 * Electrodes connectivity processing (in progress)
 
 ### fMRI connectivity processing

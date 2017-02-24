@@ -21,11 +21,11 @@ For example, you wish to calculate the resting state dynamics of 0.5s windows le
 
 `python -m src.preproc.meg -s subject-name -a laus125 -t rest -f rest_functions -i MNE --l_freq 8 --h_freq 10 --windows_length 500 --windows_shift 100 --extract_mode mean_flip`
 
-The end result of this call is two files, labels_data_rh.npz, and labels_data_lh.npz. Each one contains two variables, data (numpy matrix, #cortical labels x T), and names, which is the cortical labels names.
+The end result of this call is two files, labels_data_rh.npz, and labels_data_lh.npz. Each one contains two variables, data (numpy matrix, #cortical labels x T), and names, which is the cortical labels names. If you wish to run a resting state analysis, take a look [here](https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing#meg-connectivity-processing).
 
 If you wish to call this script from python, take a look at the example in src.preproc.examples.meg, function calc_rest:
 ```
-from src.preproc import meg as meg
+from src.preproc import meg
 from src.utils import utils
 args = meg.read_cmd_args(dict(
     subject=args.subject,

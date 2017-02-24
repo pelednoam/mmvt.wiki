@@ -31,6 +31,9 @@ For example, if you wish to:
 
 `python -m src.preproc.fMRI -s subject-name -a laus125 -f calc_lables_connectivity --connectivity_modality fmri connectivity_method=corr,cv --windows_length 20 --windows_shift 3`
 
+// This call will produce the following files in the links/mmvt_blend/subject-name/connectivity:
+// * fmri-
+
 If you wish to call this script from code, take a look at the example in src.preproc.examples.connectivity.calc_fmri_connectivity:
 
 ```

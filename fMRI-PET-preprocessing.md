@@ -110,3 +110,10 @@ If you wish to call this function in code, look at the function analyze_resting_
 `python -m src.preproc.examples.fMRI -s subject-name -a atlas-name -f analyze_resting_state`
 
 Remember that if you are using the aparc.DKTatlas40 atlas, you don't need to use the -a flag.
+
+### Finding the fMRI TR
+If you don't know the TR, you can user the FreeSurfer mri_info utility, or call this function:
+
+`python -m src.preproc.fMRI -s subject-name -f get_tr --fmri_fname fmri_fname`
+
+Where fmri_fname is your fMRI file's name, like subject-name.fsaverage.rh.nii.gz for example.The only two supported file types are nii.gz and mgz. If fmri-fname type is nii.gz, the code will convert it to mgz.

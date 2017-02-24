@@ -66,7 +66,7 @@ Of Course, you can also use the sftp flags.
 **Troubleshoot**: If for some reason the connection or the data transfer fails rerun the command by adding the overwrite_fs_files flag to overwrite the files: 
 `python -m src.preproc.anatomy -s subj01 -a atlas_name --overwrite_fs_files 1`
 
-## Create the blend files
+## Creating the blend files
 After this step is completed you are now ready to create the subject’s blend file (the file you’ll open in Blender): 
 
 `python -m src.mmvt_addon.scripts.create_new_subject -s subj01 -a atlas_name`

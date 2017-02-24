@@ -16,12 +16,7 @@ The fMRI preprocessing creates two files, one for each hemisphere: labels_data_{
 
 `python -m src.preproc.connectivity -s subject-name -a atlas-name -f calc_lables_connectivity --connectivity_modality fmri --connectivity_method connectivity-method --windows_length windows-length --windows_shift windows-shift`
 
-Where the connectivity-method is the method you want to use to calculate the functional connectivity. The methods that are supported are Pearson correlation (corr) and Phase Lag Index (pli).The calculation will be done using sliding windows, according to the window-length (the length of the windows) and window-shift (the shift in each slide). You can also calculate the coefficient variation of the values by concatenating 'cv' (using a comma) to the connectivity-method. The unit of the length and shift of the windows is the fMRI TR. For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, then the length of the windows will be 60s, and the windows shift 9s.
-If you don't know the TR, you can user the FreeSurfer mri_info utility, or call this function:
-
-`python -m src.preproc.fMRI -s subject-name -f get_tr --fmri_fname fmri_fname`
-
-Where fmri_fname is your fMRI file's name, like subject-name.fsaverage.rh.nii.gz for example.The only two supported file types are nii.gz and mgz. If fmri-fname type is nii.gz, the code will convert it to mgz.
+Where the connectivity-method is the method you want to use to calculate the functional connectivity. The methods that are supported are Pearson correlation (corr) and Phase Lag Index (pli).The calculation will be done using sliding windows, according to the window-length (the length of the windows) and window-shift (the shift in each slide). You can also calculate the coefficient variation of the values by concatenating 'cv' (using a comma) to the connectivity-method. The unit of the length and shift of the windows is the [fMRI TR](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#finding-the-fmri-tr). For example, if your fMRI TR is 3s,  windows-length=20 and windows-shift=3, then the length of the windows will be 60s, and the windows shift 9s.
 
 The end result is the following files in the links/mmvt_blend/subject-name/connectivity:
 * fmri_connectivity-method.npy: The numpy matrix, NxNxW, where N is the number of the cortical labels and W is the number of windows. 

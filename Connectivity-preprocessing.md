@@ -24,15 +24,15 @@ If you don't know the TR, you can user the FreeSurfer mri_info utility, or call 
 Where fmri_fname is your fMRI file's name, like subject-name.fsaverage.rh.nii.gz for example.The only two supported file types are nii.gz and mgz. If fmri-fname type is nii.gz, the code will convert it to mgz.
 
 The end result is the following files in the links/mmvt_blend/subject-name/connectivity:
-* fmri_{connectivity-method}.npy: The numpy matrix, NxNxW, where N is the number of the cortical labels and W is the number of windows. 
-* fmri_{connectivity-method}.npz: The connectivity properties for visualization.
+* fmri_connectivity-method.npy: The numpy matrix, NxNxW, where N is the number of the cortical labels and W is the number of windows. 
+* fmri_connectivity-method.npz: The connectivity properties for visualization.
 * fmri_vertices.pkl: The vertices information for visualization.
-In case you added cv to the connectivity-method, these files will also be created:
-* fmri_{connectivity-method}_cv.npy: The coefficient variation of the fmri_{connectivity-method} matrix.
-* fmri_{connectivity-method}_cv.npz: The coefficient variation connectivity properties for visualization.
-* fmri_{connectivity-method}_cv_mean.npy: The mean of the fmri_{connectivity-method}_cv.npy matrix
-* fmri_{connectivity-method}_cv_mean.csv: A cortical labels coloring file, which is saved in the ../coloring folder.
 
+In case you added cv to the connectivity-method, these files will also be created:
+* fmri_connectivity-method_cv.npy: The coefficient variation of the fmri_connectivity-method matrix.
+* fmri_connectivity-method_cv.npz: The coefficient variation connectivity properties for visualization.
+* fmri_connectivity-method_cv_mean.npy: The mean of the fmri_connectivity-method_cv matrix
+* fmri_connectivity-method_cv_mean.csv: A cortical labels coloring file, which is saved in the ../coloring folder.
 
 For example, if you wish to:
 * Calculate the correlation between the fMRI BOLD signal of the cortical labels time course

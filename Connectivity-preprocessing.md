@@ -53,7 +53,22 @@ For calculating MEG restings state connectivity, you should call the script like
 * Calculate the phase lag index (PLI) of the cortical labels 
 * Parcellated according to the  [Lausanne125](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0048121) atlas
 * Calculate, like in the fMRI, the coefficient of variation
-* Find much faster dynamics, 0.5s windows length, and 0.1s windows shift:
+* Find much faster dynamics, 0.5s windows length, and 0.1s windows shift
 
 `python -m src.preproc.fMRI -s subject-name -a laus125 -f calc_lables_connectivity --connectivity_modality meg connectivity_method=pli,cv --windows_length 500 --windows_shift 100`
 
+To call this function in code you should:
+
+```
+from src.preproc import connectivity as con
+args = con.read_cmd_args(dict(
+    subject=args.subject,
+    atlas='laus125',
+    function='calc_lables_connectivity',
+    connectivity_modality='meg',
+    connectivity_method='pli,cv',
+    windows_length=500,
+    windows_shift=100
+))
+con.call_main(args)
+```

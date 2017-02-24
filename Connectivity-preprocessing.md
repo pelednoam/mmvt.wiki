@@ -12,7 +12,7 @@ Second, process the output of the first step for creating the connectivity files
 * Electrodes connectivity processing (in progress)
 
 ### fMRI connectivity processing
-The fMRI preprocessing creates two files, one for each hemisphere: labels_data_{atlas-name}{resting_state_measure}{hemi}.npz. The files are located in the links/mmvt_blend/subject-name/fmri folder. These npz files include two variables: data (labels_num x T), and names, the labels names. To load them and run a functional connectivity analysis, you should call the connectivity preprocessing module as the following:
+The fMRI preprocessing creates two files, one for each hemisphere: labels_data_(atlas_name}_{labels_extract_mode}_{hemi}.npz. The files are located in the links/mmvt_blend/subject-name/fmri folder. These npz files include two variables: data (labels_num x T), and names, the labels names. To load them and run a functional connectivity analysis, you should call the connectivity preprocessing module as the following:
 
 `python -m src.preproc.connectivity -s subject-name -a atlas-name -f calc_lables_connectivity --connectivity_modality fmri --connectivity_method connectivity-method --windows_length windows-length --windows_shift windows-shift`
 

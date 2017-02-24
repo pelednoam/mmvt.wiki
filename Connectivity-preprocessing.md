@@ -23,4 +23,28 @@ If you don't know the TR, you can user the FreeSurfer mri_info utility, or call 
 
 Where fmri_fname is your fMRI file's name, like subject-name.fsaverage.rh.nii.gz for example.The only two supported file types are nii.gz and mgz. If fmri-fname type is nii.gz, the code will convert it to mgz.
 
+For example, if you wish to:
+* Calculate the correlation between the fMRI BOLD signal of the cortical labels time course
+* Where the labels are parcellated according to the [Lausanne125](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0048121) atlas  
+* Calculate also the coefficient of variation for each label
+* Use windows length of one minute and shift of 9s, where the TR is 3s
+
+`python -m src.preproc.fMRI -s subject-name -a laus125 -f calc_lables_connectivity --connectivity_modality fmri connectivity_method=corr,cv --windows_length 20 --windows_shift 3`
+
+If you wish to call this script from code, take a look at the example in src.preproc.examples.connectivity.calc_fmri_connectivity:
+
+```
+from src.preproc import connectivity as con
+args = con.read_cmd_args(dict(
+    subject=args.subject,
+    atlas='laus125',
+    function='calc_lables_connectivity',
+    connectivity_modality='fmri',
+    connectivity_method='corr,cv',
+    windows_length=20,
+    windows_shift=3
+))
+con.call_main(args)
+```
+
 ### MEG connectivity processing

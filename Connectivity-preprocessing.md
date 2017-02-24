@@ -22,3 +22,5 @@ If you don't know the TR, you can user the FreeSurfer mri_info utility, or call 
 `python -m src.preproc.fMRI -s subject-name -f get_tr --fmri_fname fmri_fname`
 
 Where fmri_fname is your fMRI file's name, like subject-name.fsaverage.rh.nii.gz for example.The only two supported file types are nii.gz and mgz. If fmri-fname type is nii.gz, the code will convert it to mgz.
+
+### MEG connectivity processing

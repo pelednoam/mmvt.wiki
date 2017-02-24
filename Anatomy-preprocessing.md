@@ -28,7 +28,7 @@ Save the changes and start a new terminal.
 Every time you start a new terminal and type alias_name it will automatically source FreeSurfer.
 
 
-### Anatomy preprocessing
+### Running anatomy preprocessing script
 cd inside the folder where the mmvt code is (/home/user/code/mmvt for example). Make sure your python is 3.4 and above. You can check that by running the following command:
 `python src/which_python.py`
 Part of the anatomy preprocessing is using Matlab (If you don’t have Matlab, we are really sorry, we’ll migrate this code to python ASAP. Meantime, you can contact us and we’ll run this step for you). Before running the script, you need to make sure you can run matlab by running “matlab” in the command line. 

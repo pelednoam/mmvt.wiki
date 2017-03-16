@@ -1,5 +1,5 @@
 ### Installation steps:
-- Download and install Blender 2.78a: [Windows](https://download.blender.org/release/Blender2.78/blender-2.78a-windows64.msi), [Linux](https://download.blender.org/release/Blender2.78/blender-2.78a-linux-glibc219-x86_64.tar.bz2) or [OSX](https://download.blender.org/release/Blender2.78/blender-2.78a-OSX_10.6-x86_64.zip). 
+- Download and install [Blender 2.78a](https://download.blender.org/release/Blender2.78/blender-2.78a-windows64.msi).
 - If you don't have git installed, install it from [here](https://git-scm.com/download/win).
 - Create a folder named "mmvt_root".
 - Open the git application (Git CMD). From the command line, go to the mmvt_root folder, and clone the MMVT code:

@@ -9,6 +9,10 @@ Then, run the following command:
 
 `python -m src.preproc.meg -s meg-subject-name -m mri-subject-name -a laus250 -f calc_epochs,calc_evokes,read_sensors_layout -t MSIT --contrast interference --t_max 2 --t_min -0.5 --data_per_task True --read_events_from_file True --events_file_name {subject}_msit_nTSSS_interference-eve.txt --cleaning_method nTSSS`
 
+There is also an example written for MSIT task:
+
+`python -m src.preproc.examples.meg -s meg-subject-name -m mri-subject-name -f calc_msit -r calc_epochs,calc_evokes,read_sensors_layout`
+
 As a result, the following files will be created in the meg-folder:
 1. The raw info data: meg-subject-name_msit_nTSSS_interference-raw-info.pkl
 2. Epochs file: meg-subject-name_msit_nTSSS_interference-epo.fif

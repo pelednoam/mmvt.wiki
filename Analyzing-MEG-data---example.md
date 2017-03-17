@@ -1,4 +1,4 @@
-###Preprocessing 
+### Preprocessing 
 Most files will be read and created in the subject's MEG folder /links/meg/task-name/subject (meg-folder).
 The files needed for MMVT will be created in the subject's MMVT folder: /links/mmvt/mri-subject-name (mmvt-folder)
 The first step will be calculating the evoked responses in the sensors level. For that, you need to have two files in the meg-folder:

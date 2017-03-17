@@ -13,6 +13,7 @@ As a result, the following files will be created in the meg-folder:
 1. The raw info data: meg-subject-name_msit_nTSSS_interference-raw-info.pkl
 2. Epochs file: meg-subject-name_msit_nTSSS_interference-epo.fif
 3. Evokes file: meg-subject-name_msit_nTSSS_interference-ave.fif
+
 And in the mmvt-folder/meg
 1. The evoked data in numpy format: meg_sensors_evoked_data.npy
 2. The evoked meta data (names, conditions and dt): meg_sensors_evoked_data_meta.npz

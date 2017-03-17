@@ -26,4 +26,4 @@ And in the mmvt-folder/meg
 ### Importing the data into MMVT
 To import the sensors evoked data, call the following command:
 
-`python -m src.mmvt_addon.scripts.import_meg_sensors -s mri-subject-name`
+`python -m src.mmvt_addon.scripts.import_meg_sensors -s mri-subject-name -a laus250`

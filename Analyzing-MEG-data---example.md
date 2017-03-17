@@ -6,6 +6,7 @@ The first step will be calculating the evoked responses in the sensors level. Fo
 2. Events file: meg-subject-name_msit_nTSSS_interference-ave.fif
 
 Then, run the following command:
+
 `python -m src.preproc.meg -s meg-subject-name -m mri-subject-name -a laus250 -f calc_epochs,calc_evokes,read_sensors_layout -t MSIT --contrast interference --t_max 2 --t_min -0.5 --data_per_task True --read_events_from_file True --events_file_name {subject}_msit_nTSSS_interference-eve.txt --cleaning_method nTSSS`
 
 As a result, the following files will be created in the meg-folder:
@@ -19,4 +20,5 @@ And in the mmvt-folder/meg
 
 ### Importing the data into MMVT
 To import the sensors evoked data, call the following command:
+
 `python -m src.mmvt_addon.scripts.import_meg_sensors -s mri-subject-name`

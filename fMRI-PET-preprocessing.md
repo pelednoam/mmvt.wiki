@@ -37,7 +37,7 @@ If you wish to run the script on more than one subject, you should write the sub
 
 Make sure you are using apostrophes in the remote folder name, the '{' character can be problematic.
 
-### Loading fMRI/PET raw data
+### Loading fMRI/PET volume file
 In case you just want to load fMRI/PET volume file (nifty image), the preprocessing script will also project the volume data on the hemispheres:
 
 `python -m src.preproc.fMRI -s subject-name -a atlas-name`

@@ -27,6 +27,8 @@ structures for the invasive electrodes. The users can also reprocess raw
 data using a wrappers for FaFast and mne-python (a python package for
 sensor and source-space analysis of MEG and EEG data).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.438343.svg)](https://doi.org/10.5281/zenodo.438343)
+
 ## Videos
 
 ![Example](https://cloud.githubusercontent.com/assets/1643819/17341466/c1ac0548-58c2-11e6-9736-a85163f80521.gif "spatial and temporal ttest result of MEG activation")

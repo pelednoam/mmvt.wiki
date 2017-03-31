@@ -5,7 +5,7 @@ First, you can find help by running the setup with the -h flag:
 
 Here are the optional flags:
 * -f: If you wish to run a specific step (or steps), you can use the -f flag with one of more of these options: install_reqs, create_links, copy_resources_files and install_addon. If you set more than one, use commas without space (-f install_reqs,create_links for example).
-* -d: If you set it to 1 (default), the setup will use the default folders locations (see Links? section). If not, you'll be asked to set the folders locations.
+* -d: If you set it to 1 (default), the setup will use the default folders locations (see [Links?](https://github.com/pelednoam/mmvt/wiki/Problems-with-running-the-setup#links) section). If not, you'll be asked to set the folders locations.
 * -g: If 1 (default), and -d is 0, you'll be able to choose the locations of the folders using a GUI. If not, you'll be using the command prompt.This option won't work without installing first the external libraries (install_reqs step)
 
 ### Links?

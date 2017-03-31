@@ -9,6 +9,7 @@ One of the links is to Blender folder, where the Blender executable file is plac
 
 `python -m src.setup -f install_addon`
 
-### Problems with installing the external python libraries (usually because of bad internet connection or a firewall)
+### Problems with installing the external python libraries 
 
-You don't need to install the external libraries if you wish to use only to open existing MMVT (blend) files. You also can't use the GUI of the setup to choose the folders locations. Don't set the -d flag to 0, run the setup, and after that, you can manually change the links or the links.csv. 
+That can happen usually because of a bad internet connection or a firewall.
+If you don't install the external libraries you'll be able only to open existing MMVT (blend) files. You also can't use the GUI of the setup to choose the folders locations. Don't set the -d flag to 0, run the setup, and after that, you can manually change the links or the links.csv. 

@@ -1,9 +1,11 @@
+In the following example, we'll run the full MEG analysis pipeline. The data is task data ([MSIT](https://www.dropbox.com/s/dpz5jgxm9ofgafq/MSIT.pptx?dl=0)). It was cleaned using nTSSS (native temporal signal space separation). 
+
 ### Preprocessing 
 Most files will be read and created in the subject's MEG folder /links/meg/task-name/subject (meg-folder).
 The files needed for MMVT will be created in the subject's MMVT folder: /links/mmvt/mri-subject-name (mmvt-folder)
 The first step will be calculating the evoked responses in the sensors level. For that, you need to have two files in the meg-folder:
 1. Raw data file: meg-subject-name_msit_nTSSS-raw.fif
-2. Events file: meg-subject-name_msit_nTSSS_interference-ave.fif
+2. Events file: meg-subject-name_msit_nTSSS_interference-eve.txt
 
 Then, run the following command:
 

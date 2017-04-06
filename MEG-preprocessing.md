@@ -1,3 +1,5 @@
+Only resting state for now... Check the example [here](https://github.com/pelednoam/mmvt/wiki/Analyzing-MEG-data:--Example).
+
 ### Resting state preprocessing
 
 For MEG resting state analysis, first, we need to create a time course per cortical label. This can be done using one call to the MEG preprocessing script:

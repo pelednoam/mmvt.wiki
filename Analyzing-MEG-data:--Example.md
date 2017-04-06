@@ -1,4 +1,4 @@
-In the following example, we'll run the full MEG analysis pipeline. The data is task data ([MSIT](https://www.dropbox.com/s/dpz5jgxm9ofgafq/MSIT.pptx?dl=0)). It was cleaned using nTSSS (native temporal signal space separation). 
+In the following example, we'll run the full MEG analysis pipeline. The data is task data ([MSIT](https://www.dropbox.com/s/dpz5jgxm9ofgafq/MSIT.pptx?dl=0)). It was cleaned using nTSSS (native temporal signal space separation). We're planning to load the MEG and MRI data in the near future (morphed to a template brain). 
 
 ### Preprocessing 
 Most files will be read and created in the subject's MEG folder /links/meg/task-name/subject (meg-folder).

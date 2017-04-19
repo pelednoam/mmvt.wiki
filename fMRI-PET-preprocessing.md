@@ -73,6 +73,21 @@ In case you wish to load PET data, you need to use the is_pet flag. Also, in PET
 
 `python -m src.preproc.fMRI -s subject-name -a atlas-name  --volume_name volume-name -t task-name --threshold 0 --symetric_colors 0 --is_pet 1`
 
+### Clean and analyze raw 4D fMRI file
+First, you should call the clean_4d_data function:
+
+`python -m src.preproc.fMRI -s subject-name -a atlas-name -f clean_4d_data --fmri_file_template=file-template --template_brain=template-brain`
+
+Where file-template is the usually a wildchar expression for finding the raw file in the links\fMRI folder. You can also create a link to the original file. For example, the file's name is f.nii, and the template brain is fsaverage5:
+
+`python -m src.preproc.fMRI -s subject-name -a atlas-name -f clean_4d_data --fmri_file_template="f*" --template_brain=fsaverage5`
+
+This function is basically a wrapper for the following freesurfer calls:
+preproc-sess, tkregister-sess, fcseed-config, fcseed-sess and selxavg3-sess.
+Those calls require a functional subdirectory, which as default is 'rest', but you can change it using the --fsd flag. 
+Also, the default values for fwhm, lfp and nskip are 6, 0.08 and 4 respectivly, and you can change them using the flags --fwhm, --lfp and --nskip.
+
+
 ### Loading SPM files
 If you have the recon-all files of your subject, you just need to use the same approach like in fMRI/PET raw data. In case you don't have the subject's MRI, you'll need to morph the result in SPM to the SPM template brain. Then, use [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) as your subject-name when calling to the fMRI preprocessing (you'll need to download colin27 first from [here](https://drive.google.com/open?id=0BxstG-_3FEEyemlXeHFDNElvZjg):
 

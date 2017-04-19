@@ -1,6 +1,7 @@
 * [Loading fMRI FsFast results](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#loading-fmri-fsfast-results)
 * [Loading fMRI/PET volume file](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#loading-fmripet-volume-file)
 * [Loading SPM files](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#loading-spm-files)
+* [Cleaning and analyzing raw 4D fMRI file](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#cleaning-and-analyzing-raw-4d-fmri-file)
 * [Rendering fMRI/PET clusters](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#rendering-fmripet-clusters)
 * [fMRI connectivity preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#fmri-connectivity-preprocessing)
 * [Finding the fMRI TR](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#finding-the-fmri-tr)
@@ -90,7 +91,7 @@ The function's output is two files, one for each hemisphere: '{}.sm{}.{}.{}.mgz'
 
 Next, if you wish to extract the time series from the cortical labels, you should call the analyze_4d_data function:
 
-`python -m src.preproc.fMRI -s subject-name -a atlas-name -f analyze_4d_data --fmri_file_template "*.{hemi}.{format}"'
+`python -m src.preproc.fMRI -s subject-name -a atlas-name -f analyze_4d_data --fmri_file_template "*.{hemi}.{format}"`
 
 You can set the fmri_file_template to be more specific like 'rest*sm6*{hemi}.mgz' for example. The function will calculate the mean of each label for each time point. If you don't want to calculate the mean for all the labels, you can set the --excluded_labels flag. The default value is 'corpuscallosum,unknown'. If you wish to calculate a different measure than the mean, you can set the --labels_extract_mode flag, where the possible values are mean,PCA and cv (coefficient of variation). You can use more than one (mean,cv for example).
 

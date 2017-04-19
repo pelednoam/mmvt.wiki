@@ -1,3 +1,10 @@
+* [Loading fMRI FsFast results](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#loading-fmri-fsfast-results)
+* [Loading fMRI/PET volume file](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#loading-fmripet-volume-file)
+* [Loading SPM files](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#loading-spm-files)
+* [Rendering fMRI/PET clusters](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#rendering-fmripet-clusters)
+* [fMRI connectivity preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#fmri-connectivity-preprocessing)
+* [Finding the fMRI TR](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing#finding-the-fmri-tr)
+
 ### Loading fMRI FsFast results
 If you wish to load FsFast results, the script will try to read the FsFast directories tree: 
 

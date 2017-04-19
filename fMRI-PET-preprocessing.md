@@ -73,20 +73,26 @@ In case you wish to load PET data, you need to use the is_pet flag. Also, in PET
 
 `python -m src.preproc.fMRI -s subject-name -a atlas-name  --volume_name volume-name -t task-name --threshold 0 --symetric_colors 0 --is_pet 1`
 
-### Clean and analyze raw 4D fMRI file
+### Cleaning and analyzing raw 4D fMRI file
 First, you should call the clean_4d_data function:
 
-`python -m src.preproc.fMRI -s subject-name -a atlas-name -f clean_4d_data --fmri_file_template=file-template --template_brain=template-brain`
+`python -m src.preproc.fMRI -s subject-name -f clean_4d_data --fmri_file_template=file-template`
 
-Where file-template is the usually a wildchar expression for finding the raw file in the links\fMRI folder. You can also create a link to the original file. For example, the file's name is f.nii, and the template brain is fsaverage5:
-
-`python -m src.preproc.fMRI -s subject-name -a atlas-name -f clean_4d_data --fmri_file_template="f*" --template_brain=fsaverage5`
+Where file-template is the usually a wildchar expression for finding the raw file in the subject's fMRI folder. You can also create a link to the original file. For example, if your file's name is f.nii, use can set the --fmri_file_template to be "f.*".
 
 This function is basically a wrapper for the following freesurfer calls:
 preproc-sess, tkregister-sess, fcseed-config, fcseed-sess and selxavg3-sess.
 Those calls require a functional subdirectory, which as default is 'rest', but you can change it using the --fsd flag. 
 Also, the default values for fwhm, lfp and nskip are 6, 0.08 and 4 respectivly, and you can change them using the flags --fwhm, --lfp and --nskip.
 
+Usually, these freesurfer functions are morphing the data into the template brain. For doing so, you need to set the  --template_brain flag to a template brain, like fsaverage, or fsaverage5. If you are not setting this flag, the data will remain in the subject's MRI space. This option is preferable if later you want to import the data into the subject's MMVT file. 
+The function's output is two files, one for each hemisphere: '{}.sm{}.{}.{}.mgz'.format(fsd, int(fwhm), trg_subject, hemi). If you've picked the default values, didn't morph the data to a template brain, and set fsd to rest for example (if the data is resting state fMRI), the files will be named rest.sm6.subject-name.rh.mgz and rest.sm6.subject-name.lh.mgz
+
+Next, if you wish to extract the time series from the cortical labels, you should call the analyze_4d_data function:
+
+`python -m src.preproc.fMRI -s subject-name -a atlas-name -f analyze_4d_data --fmri_file_template "*.{hemi}.{format}"'
+
+You can set the fmri_file_template to be more specific like 'rest*sm6*{hemi}.mgz' for example. The function will calculate the mean of each label for each time point. If you don't want to calculate the mean for all the labels, you can set the --excluded_labels flag. The default value is 'corpuscallosum,unknown'. If you wish to calculate a different measure than the mean, you can set the --labels_extract_mode flag, where the possible values are mean,PCA and cv (coefficient of variation). You can use more than one (mean,cv for example).
 
 ### Loading SPM files
 If you have the recon-all files of your subject, you just need to use the same approach like in fMRI/PET raw data. In case you don't have the subject's MRI, you'll need to morph the result in SPM to the SPM template brain. Then, use [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) as your subject-name when calling to the fMRI preprocessing (you'll need to download colin27 first from [here](https://drive.google.com/open?id=0BxstG-_3FEEyemlXeHFDNElvZjg):

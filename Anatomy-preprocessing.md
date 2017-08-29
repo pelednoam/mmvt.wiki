@@ -34,7 +34,8 @@ cd inside the folder where the mmvt code is (/home/user/code/mmvt for example). 
 Part of the anatomy preprocessing is using Matlab (If you don’t have Matlab, we are really sorry, we’ll migrate this code to python ASAP. Meantime, you can contact us and we’ll run this step for you). Before running the script, you need to make sure you can run matlab by running “matlab” in the command line. If you areldy have matlab installed, but you can't run it by calling "matlab" from the command line, you have two options:
 1) Copy the default_args.ini file from the resources folder, under the mmvt code folder. Edit the file and set your matlab_cmd full path command.
 2) On Linux based OS, add a matlab alias to the basrc/cshrc files.
-
+To make sure you can run matlab, run the following command:
+'python -m src.run_matlab'
 
 Now you can run the anatomy preprocessing. Here we are using ‘subj01’ as the name for the subject, you should replace it with your own subject’s name:
 

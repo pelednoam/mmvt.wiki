@@ -1,7 +1,7 @@
 If you are a windows user, [this](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide) is your tutorial.
 
 ### Installation steps:
-- Download Blender 2.78a: [Linux](https://download.blender.org/release/Blender2.78/blender-2.78a-linux-glibc219-x86_64.tar.bz2) or [OSX](https://download.blender.org/release/Blender2.78/blender-2.78a-OSX_10.6-x86_64.zip). 
+- Download the latest stable Blender: [Linux](https://www.blender.org/download/Blender2.78/blender-2.78c-linux-glibc219-x86_64.tar.bz2) or [OSX](https://www.blender.org/download/Blender2.78/blender-2.78c-OSX_10.6-x86_64.zip). 
 - Create a folder named "mmvt_root"
 - Go to the mmvt_root folder, and clone the MMVT code (git clone https://github.com/pelednoam/mmvt.git)
 - If you're already using python 3.4 and above, you can just use your current installation. If not, it's recommended to install [Anaconda](https://www.continuum.io/downloads), python 3.x version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Linux-Mac-python-installation-without-Anaconda).

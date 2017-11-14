@@ -29,13 +29,6 @@ sensor and source-space analysis of MEG and EEG data).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.438343.svg)](https://doi.org/10.5281/zenodo.438343)
 
-## Videos
-
-![Example](https://cloud.githubusercontent.com/assets/1643819/17341466/c1ac0548-58c2-11e6-9736-a85163f80521.gif "spatial and temporal ttest result of MEG activation")
-![Example](https://cloud.githubusercontent.com/assets/1643819/17341742/03e0af80-58c4-11e6-8587-125cde58e6b8.gif "MEG & Electrodes & Coherence")
-### Inflating Brain
-![inflating_meg](https://user-images.githubusercontent.com/1643819/32626655-f58758be-c55d-11e7-94c6-de246c291905.gif)
-
 ## Installation
 Please go through the installation in this wiki [page](https://github.com/pelednoam/mmvt/wiki/Installation).
 

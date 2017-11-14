@@ -36,10 +36,6 @@ sensor and source-space analysis of MEG and EEG data).
 ### Inflating Brain
 ![inflating_meg](https://user-images.githubusercontent.com/1643819/32626655-f58758be-c55d-11e7-94c6-de246c291905.gif)
 
-## Tutorials
-![Example](https://cloud.githubusercontent.com/assets/1643819/17341371/4d3505de-58c2-11e6-8bae-91165c573a07.gif "MEG-fMRI-electrodes example")
-
-
 ## Installation
 Please go through the installation in this wiki [page](https://github.com/pelednoam/mmvt/wiki/Installation).
 

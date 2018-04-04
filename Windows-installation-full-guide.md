@@ -1,5 +1,5 @@
 ### Installation steps:
-- Download and install the latest stable (2.79a) [Blender](https://www.blender.org/download).
+- Download and install the latest stable (2.79a) [Blender](https://download.blender.org/release/Blender2.79/blender-2.79a-windows64.msi).
 - If you don't have git installed, install it from [here](https://git-scm.com/download/win).
 - Create a folder named "mmvt_root".
 - Open the git application (Git CMD). From the command line, go to the mmvt_root folder, and clone the MMVT code:

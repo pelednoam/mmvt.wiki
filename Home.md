@@ -39,7 +39,13 @@ Also in the preprocessing tool there are few call to freesurfer, so mainly to cr
 Beside of that, you can use the tool also on windows.
 
 ## Template brain
-To get started, download and extract [colin27](https://drive.google.com/file/d/0BxstG-_3FEEyM1JpVzlsVHVJVDg/view?usp=sharing) (SPM template brain) into your MMVT folder. Then, run Blender with the script you've created and open colin27.blend file. After that, hover with the mouse on the 3D brain panel, press "space", write "run MMVT addon" and press enter.
+We've imported [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) into MMVT, and included data we morphed from a patient. The data includes recording from EEG, MEG, fMRI, and sEEG for the [MSIT](https://www.nature.com/articles/nprot.2006.48) task. The data can be downloaded from [here](https://www.dropbox.com/s/hpt5t9gt8migna8/colin27.zip?dl=0) (1GB). Extract the zip file in the mmvt_blend folder which was created in your mmvt_root folder. Then, open Blender, close the splash screen and open (File->open) colin's blend file (colin27_laus125.blend). After that, you'll need to press space anywhere on the screen, write "run mmvt" and press enter. We've also written several self-explanatory tasks for this data, that can be found [here](https://tinyurl.com/yd2axzsg) (feel free the add comments).
+Few Blender shortcuts you should know:
+* Rotate the brain using the middle mouse button.
+* Select objects (electrodes / sensors / cortical lables) using the right mouse button. To select cortical labels you need to change first the view to "ROIs" in the Appearence panel.
+* Zoom in/out using the mouse scrolling.
+
+The features can be seen [here](https://youtu.be/yBba7f12GmQ)
 
 ## Contributors
 - Ohad Felsenstein (ohad.felsenstein@biu.ac.il)

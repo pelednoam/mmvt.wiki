@@ -5,10 +5,10 @@ First, you can find help by running the setup with the -h flag:
 
 Here are the optional flags:
 * -f: If you wish to run a specific step (or steps), you can use the -f flag with one of more of these options: install_reqs, create_links, copy_resources_files and install_addon. If you set more than one, use commas without space (-f install_reqs,create_links for example).
-* -d: If you set it to 1 (default), the setup will use the default folders locations (see [Links?](https://github.com/pelednoam/mmvt/wiki/Problems-with-running-the-setup#links) section). If not, you'll be asked to set the folders locations.
+* -d: If you set it to 1 (default), the setup will use the default folders locations (see [Links](https://github.com/pelednoam/mmvt/wiki/Problems-with-running-the-setup#links) section). If not, you'll be asked to set the folders locations.
 * -g: If 1 (default), and -d is 0, you'll be able to choose the locations of the folders using a GUI. If not, you'll be using the command prompt.This option won't work without installing first the external libraries (install_reqs step)
 
-### Links?
+### Links
 Under the mmvt_root folder, you can find the links folder. The setup will create all its folders under the mmvt_root folder (unless you set the -d flag to 0, and chose a different location) and set the links to those folders. Beside of creating the actual links, a links.csv file will be created, storing the links locations.
 When trying to find those folders, MMVT first tries to access the links. If a link is broken or doesn't exist MMVT will try to read it from the csv file. Worse case scenario, you can delete all the links (if exist), and just manually set the links.csv and re-run setup with the -f install_addon flag:
 

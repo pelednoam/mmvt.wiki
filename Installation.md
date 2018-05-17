@@ -2,6 +2,8 @@ If you are a windows user, [this](https://github.com/pelednoam/mmvt/wiki/Windows
 
 ### Installation steps:
 - Download the latest stable [Blender](https://www.blender.org/). 
+<a href="https://www.blender.org/" target="_blank">Blender</a>
+
 - Create a folder named "mmvt_root"
 - Go to the mmvt_root folder, and clone the MMVT code (git clone https://github.com/pelednoam/mmvt.git)
 - If you're already using python 3.6 and above, you can just use your current installation. If not, it's recommended to install [Anaconda](https://www.continuum.io/downloads), python 3.x version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Linux-Mac-python-installation-without-Anaconda).

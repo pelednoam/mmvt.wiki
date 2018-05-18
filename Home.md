@@ -12,6 +12,8 @@ The users can also reprocess raw data using wrappers for FaFast and mne-python (
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.438343.svg)](https://doi.org/10.5281/zenodo.438343)
 
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/pelednoam/mmvt.svg?columns=all)](https://waffle.io/pelednoam/mmvt)
+
 ## Installation
 Please go through the installation in this wiki [page](https://github.com/pelednoam/mmvt/wiki/Installation).
 

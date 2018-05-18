@@ -12,3 +12,6 @@ For FreeSurfer to work, you should:
 To create the MMVT launcher, you need to run:
 * sudo apt-get install --no-install-recommends gnome-panel
 * gnome-desktop-item-edit --create-new ~/Desktop
+
+* sudo chown -R user:user mmvt_root/
+

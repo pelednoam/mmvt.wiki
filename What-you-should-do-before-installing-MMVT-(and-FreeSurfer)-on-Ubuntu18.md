@@ -1,6 +1,6 @@
 Python3 is already installed on unubtu18, here is what you should run before installing MMVT:
 * sudo apt install python3-distutils
-* sudo python3 resources/get-pip.py 
+* sudo python3 mmvt_root/mmvt_code/resources/get-pip.py 
 * sudo apt install python3-testresources
 * sudo apt-get install python3-tk
 

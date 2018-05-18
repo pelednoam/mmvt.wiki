@@ -3,8 +3,6 @@ Python3 is already installed on unubtu18, here is what you should run before ins
 * sudo python3 resources/get-pip.py 
 * sudo apt install python3-testresources
 * sudo apt-get install python3-tk
-* sudo apt-get install --no-install-recommends gnome-panel
-* sudo apt install gnome-tweak-tool
 
 For FreeSurfer to work, you should:
 * sudo apt-get install csh
@@ -14,4 +12,6 @@ For FreeSurfer to work, you should:
 * sudo rm /tmp/libpng12.deb
 * sudo apt-get install libjpeg62-dev
 
-gnome-desktop-item-edit --create-new ~/Desktop
+To create the MMVT launcher, you need to run:
+* sudo apt-get install --no-install-recommends gnome-panel
+* gnome-desktop-item-edit --create-new ~/Desktop

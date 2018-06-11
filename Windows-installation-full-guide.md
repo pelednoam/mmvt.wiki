@@ -14,6 +14,7 @@
 - Open the "Anaconda Prompt" application. Go to the mmvt_code folder by using the cd command and run the mmvt setup:
 `python -m src.setup`.
 - When the setup ends a message with directions will appear in the terminal. Please follow the instructions to complete the setup.
+
   Example:
 > Sorry, automatically installing external python libs in python will be implemented in the future.
 > Meanwhile, you can do the following:
@@ -22,7 +23,7 @@
 > 3) Run "bin\python.exe C:\Users\Jhon\Desktop\mmvt\mmvt_root\mmvt_code\resources\get-pip.py"
 > 4) Run "Scripts\pip install matplotlib zmq pizco scipy mne joblib tqdm nibabel pdfkit decorator Pillow scikit-learn gitpython"
 
- 
+
 ### The setup script steps:
 - Installation of all the necessary python libraries. 
 - If the script won't find the Blender installation, it'll ask you to locate it. 

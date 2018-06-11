@@ -6,14 +6,23 @@
 - From the command line, go to the mmvt_root folder:
   1) Copy the folder path. <br>
      Example: c:\Users\Jhon\Desktop\mmvt_root   
-  2) In the Git CMD terminal type the letters 'cd' and hit space and paste the folder. <br>
+  2) In the Git CMD terminal type the letters: cd hit space and paste the folder. <br>
      Example: cd c:\Users\Jhon\Desktop\mmvt_root 
 - Clone the MMVT code to the new line opened in the terminal: `git clone https://github.com/pelednoam/mmvt.git`. 
-- A folder named "mmvt" will be created under the mmvt_root folder. Rename it to mmvt-code folder.
+- A folder named "mmvt" will be created under the mmvt_root folder. Rename it to mmvt_code folder.
 - Install [Anaconda](https://www.anaconda.com/download/#windows) (recommended), python 3.6 version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Windows-Installation-without-Anaconda).
-- Open the "Anaconda Prompt" application. cd to the mmvt-code folder and run the mmvt setup:
+- Open the "Anaconda Prompt" application. Go to the mmvt_code folder by using the cd command and run the mmvt setup:
 `python -m src.setup`.
+- When the setup ends a message with directions will appear in the terminal. Please follow the instructions to complete the setup.
+  Example:
+> Sorry, automatically installing external python libs in python will be implemented in the future.
+> Meanwhile, you can do the following:
+> 1) Open a terminal window as administrator: Right click on the "Command Prompt" shortcut from the start menu and choose "Run as administrator"
+> 2) Change the directory to "C:\Program Files\Blender Foundation\Blender\2.79\python".
+> 3) Run "bin\python.exe C:\Users\Jhon\Desktop\mmvt\mmvt_root\mmvt_code\resources\get-pip.py"
+> 4) Run "Scripts\pip install matplotlib zmq pizco scipy mne joblib tqdm nibabel pdfkit decorator Pillow scikit-learn gitpython"
 
+ 
 ### The setup script steps:
 - Installation of all the necessary python libraries. 
 - If the script won't find the Blender installation, it'll ask you to locate it. 

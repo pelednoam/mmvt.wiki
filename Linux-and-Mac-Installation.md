@@ -1,4 +1,4 @@
-If you are a **_windows_** user, [this](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide) is your tutorial.
+If you are a **_windows_** user, [this](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide) is the tutorial for you.
 
 ### Installation steps:
 - Download the latest stable [Blender](https://www.blender.org/). 

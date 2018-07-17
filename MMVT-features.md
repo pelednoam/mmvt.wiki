@@ -8,7 +8,9 @@
 * Create a 3D brain, including the cortex and the subcortical structures, from FreeSurfers MRI scan reconstruction.
 * Interactive 3D view of the brain, including rotation, zooming and shifting. The user can also hide each hemisphere and 
   subcortical region.		
-* Parcellae the cortex into cortical labels.		
+* Parcellae the cortex into cortical labels.
+  * Homogeneously color all labels or each label separately. 
+  * Color the contours of all labels or each label separately.	
 * Interactive slice viewer that is synched with the 3D brain model, supports MRI and CT.
 * Import the pial surface on the slice viewer which is reconstructed from the MRI scan.
 * 3D slicer divides the 3D brain model in 3 different axis viewpoints.	 		

@@ -17,6 +17,7 @@
 * Morph between the pial surface, the inflated surface and the flat surface.	
 * Calculate the skull thickness in an interactive panel for surgery planning.
 * Manually color different parts of the cortex and subcortical structures.
+* Customize the color bar appearance and color palette.
 
 		
 ### fMRI & PET

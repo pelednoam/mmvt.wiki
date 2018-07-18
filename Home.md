@@ -16,14 +16,23 @@ The users can also reprocess raw data using wrappers for FaFast and mne-python (
 
 [![Waffle.io - Columns and their card count](https://badge.waffle.io/pelednoam/mmvt.svg?columns=all)](https://waffle.io/pelednoam/mmvt)
 
-## Installation
-Please go through the installation in this wiki [page](https://github.com/pelednoam/mmvt/wiki/Installation).
 
-After the installation, you'll enter the yet-not-documented territory. please contact us: npeled@mgh.harvard.edu or ohad.felsenstein@biu.ac.il
+## Installation
+**Windows** [full guide](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide)
+
+**Linux & Mac OS** [full guide](https://github.com/pelednoam/mmvt/wiki/Linux-and-OSX-Installation)ation).
 
 The tool itself can run on windows, mac and linux. If you want to connect it to freeview, you'll need to run it only on freesurfer compatible os, meaning linux and mac.
 Also in the preprocessing tool there are few call to freesurfer, so mainly to create the anatomy files you'll need an os that supports freesurfer.
 Beside of that, you can use the tool also on windows.
+
+
+## Template brain
+We've imported [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) into MMVT, and included data we morphed from a patient. The data includes recording from EEG, MEG, fMRI, and sEEG for the [MSIT](https://www.nature.com/articles/nprot.2006.48) task. The data can be downloaded from [here](https://www.dropbox.com/s/hpt5t9gt8migna8/colin27.zip?dl=0) (1GB). Extract the zip file in the mmvt_blend folder which was created in your mmvt_root folder. Then, open Blender, close the splash screen and open (File->open) colin's blend file (colin27_laus125.blend).
+
+* To learn more about the tool you can find several self-explanatory tasks for Colin27 data [here](https://tinyurl.com/yd2axzsg) (feel free the add comments).
+    - Step by step answers for the tasks can be found [here](https://docs.google.com/document/d/1FD2vA_eSbGMsZIxZs_8wAstyNN5QMYIxkV35jaj2qyM/edit?usp=sharing)
+
 
 ## Update the code
 
@@ -38,12 +47,6 @@ The program can be updated without using the "git pull" function.
 * In the Git CMD terminal type the letters: cd hit space and write the path to the mmvt_code folder. 
   Example: cd c:\Users\Jhon\Desktop\mmvt_root\mmvt_code
 * Type: git pull
-
-## Template brain
-We've imported [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) into MMVT, and included data we morphed from a patient. The data includes recording from EEG, MEG, fMRI, and sEEG for the [MSIT](https://www.nature.com/articles/nprot.2006.48) task. The data can be downloaded from [here](https://www.dropbox.com/s/hpt5t9gt8migna8/colin27.zip?dl=0) (1GB). Extract the zip file in the mmvt_blend folder which was created in your mmvt_root folder. Then, open Blender, close the splash screen and open (File->open) colin's blend file (colin27_laus125.blend).
-
-* To learn more about the tool you can find several self-explanatory tasks for Colin27 data [here](https://tinyurl.com/yd2axzsg) (feel free the add comments).
-    - Step by step answers for the tasks can be found [here](https://docs.google.com/document/d/1FD2vA_eSbGMsZIxZs_8wAstyNN5QMYIxkV35jaj2qyM/edit?usp=sharing)
 
 Few Blender shortcuts you should know:
 * Rotate the brain using the middle mouse button.

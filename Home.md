@@ -20,7 +20,7 @@ The users can also reprocess raw data using wrappers for FaFast and mne-python (
 ## Installation
 **Windows** [full guide](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide)
 
-**Linux & Mac OS** [full guide](https://github.com/pelednoam/mmvt/wiki/Linux-and-OSX-Installation)ation).
+**Linux & Mac OS** [full guide](https://github.com/pelednoam/mmvt/wiki/Linux-and-OSX-Installation).
 
 The tool itself can run on windows, mac and linux. If you want to connect it to freeview, you'll need to run it only on freesurfer compatible os, meaning linux and mac.
 Also in the preprocessing tool there are few call to freesurfer, so mainly to create the anatomy files you'll need an os that supports freesurfer.

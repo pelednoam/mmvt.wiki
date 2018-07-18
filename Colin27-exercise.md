@@ -1,4 +1,4 @@
-#  Exercise for the Multi-modality visualization tool
+Answers for the exercise can be found [here](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise---answers)
   
 ### **MEG**
 

@@ -1,5 +1,7 @@
-Full document with pictures can be found [here](https://docs.google.com/document/d/148KeOY5K2yxXrUbOSI372N9u4mkU3xD6gqXImZrEnKg/edit?usp=sharing)
-
+A document with pictures can be found [here](https://docs.google.com/document/d/148KeOY5K2yxXrUbOSI372N9u4mkU3xD6gqXImZrEnKg/edit?usp=sharing)
+ 
+<br>
+<br>
 
 1. At the ‘Where Am I’ set the MNI coordinates to:  -12.03, -28.36, 43.63  
 

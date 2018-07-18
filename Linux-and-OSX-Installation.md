@@ -19,6 +19,7 @@ If you are a **_windows_** user, [this](https://github.com/pelednoam/mmvt/wiki/W
 
 ### After running the setup script
 - Create a script for running Blender from the terminal (and also source Freesurfer if you've installed it). You can find examples in misc/launch_mmvt for Linux and Mac.
+You can find more information about how to run Blender from the terminal [here](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html#platforms).
 
 ### How to create the links manually
 In case you don't want to use the gui for selecting your folders, before running the setup, run this command:

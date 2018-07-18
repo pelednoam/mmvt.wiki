@@ -16,7 +16,7 @@
 * [Common installation issues](https://github.com/pelednoam/mmvt/wiki/Problems-with-running-the-setup)
 
 **PreProcessing**
-*[Anatomy preprocessing](https://github.com/pelednoam/mmvt/wiki/Anatomy-preprocessing)
-*[fMRI PET preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing)
-*[MEG preprocessing](https://github.com/pelednoam/mmvt/wiki/MEG-preprocessing)
-*[Connectivity preprocessing](https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing)
+* [Anatomy preprocessing](https://github.com/pelednoam/mmvt/wiki/Anatomy-preprocessing)
+* [fMRI PET preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing)
+* [MEG preprocessing](https://github.com/pelednoam/mmvt/wiki/MEG-preprocessing)
+* [Connectivity preprocessing](https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing)

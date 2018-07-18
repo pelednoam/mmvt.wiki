@@ -13,15 +13,14 @@
 - Install [Anaconda](https://www.anaconda.com/download/#windows) (recommended), python 3.6 version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Windows-Installation-without-Anaconda).
 - Open the "Anaconda Prompt" application. Go to the mmvt_code folder by using the cd command and run the mmvt setup:
 `python -m src.setup`.
-- When the setup ends a message with directions will appear in the terminal. Please follow the instructions to complete the setup.
+- **When the setup ends a message with directions will appear in the terminal. Please follow the instructions to complete the setup**. Here is an example of such a message:
 
-  Example:
-> Sorry, automatically installing external python libs in python will be implemented in the future.
-> Meanwhile, you can do the following:
-> 1) Open a terminal window as administrator: Right click on the "Command Prompt" shortcut from the start menu and choose "Run as administrator"
-> 2) Change the directory to "C:\Program Files\Blender Foundation\Blender\2.79\python".
-> 3) Run "bin\python.exe C:\Users\Jhon\Desktop\mmvt\mmvt_root\mmvt_code\resources\get-pip.py"
-> 4) Run "Scripts\pip install matplotlib zmq pizco scipy mne joblib tqdm nibabel pdfkit decorator Pillow scikit-learn gitpython"
+Sorry, automatically installing external python libs in python will be implemented in the future.
+Meanwhile, you can do the following:
+1) Open a terminal window as administrator: Right click on the "Command Prompt" shortcut from the start menu and choose "Run as administrator"
+2) Change the directory to "C:\Program Files\Blender Foundation\Blender\2.79\python".
+3) Run "bin\python.exe C:\Users\Jhon\Desktop\mmvt\mmvt_root\mmvt_code\resources\get-pip.py"
+4) Run "Scripts\pip install matplotlib zmq pizco scipy mne joblib tqdm nibabel pdfkit decorator Pillow scikit-learn gitpython"
 
 
 ### The setup script steps:
@@ -35,6 +34,8 @@
 - Create a script for running Blender from the terminal. You can find such a script in the mmvt_code/misc/mmvt.bat. 
 - Try to run it. If it works, just create a shortcut to this file. Place the shortcut on your Desktop, and change the icon to the icon located in mmvt_code/misc/bleder.ico.
 - If the bat file doesn't work, you'll need to change the location of blender.exe in the bat file. Don't change it in place. First, copy it to a different folder which isn't under mmvt_code folder, and only then creates the shortcut.
+
+You can find more information about how to run Blender from the terminal [here](https://docs.blender.org/manual/en/dev/render/workflows/command_line.html#platforms).
 
 ### How to create the links manually
 In case you don't want to use the gui for selecting your folders, before running the setup, run this command:

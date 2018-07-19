@@ -3,6 +3,7 @@
 * Filter the selected sources (EEG/MEG evoked response for cortical labels, electrodes, etc) according to selected 
   function (e.g. RMS between two conditions).
 * Play activity over time interactively. The activity is being plotted on the brain and shown as time-series graphs.
+* Report generator dynamically modified from HTML template with figures created on MMVT.
 
 ### Anatomy		
 * Create a 3D brain, including the cortex and the subcortical structures, from FreeSurfers MRI scan reconstruction.

@@ -21,9 +21,9 @@ The users can also reprocess raw data using wrappers for FaFast and mne-python (
 
 ## Features
 
-A list of features can be found [here](https://github.com/pelednoam/mmvt/wiki/MMVT-features)
+The list of features can be found [here](https://github.com/pelednoam/mmvt/wiki/MMVT-features)
 
-The features can be seen [here](https://www.youtube.com/watch?v=vPD4DorhMgA&t=9s)
+A video of the features can be seen [here](https://www.youtube.com/watch?v=vPD4DorhMgA&t=9s)
 
 ## Installation
 **Windows** [full guide](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide)

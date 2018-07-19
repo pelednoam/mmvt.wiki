@@ -1,5 +1,5 @@
 **General**
-* [MMVT](https://github.com/pelednoam/mmvt/wiki)
+* [Home](https://github.com/pelednoam/mmvt/wiki)
 * [MMVT features](https://github.com/pelednoam/mmvt/wiki/MMVT-features)
 * [Colin27 exercise](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise)
 * [Colin27 exercise - answers](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise---answers)

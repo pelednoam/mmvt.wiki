@@ -21,3 +21,6 @@
 * [fMRI PET preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing)
 * [MEG preprocessing](https://github.com/pelednoam/mmvt/wiki/MEG-preprocessing)
   * [Example](https://github.com/pelednoam/mmvt/wiki/Analyzing-MEG-data:--Example)
+
+**Panels**
+* [Skull](https://github.com/pelednoam/mmvt/wiki/Skull-panel)

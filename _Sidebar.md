@@ -22,8 +22,5 @@
 * [MEG preprocessing](https://github.com/pelednoam/mmvt/wiki/MEG-preprocessing)
   * [Example](https://github.com/pelednoam/mmvt/wiki/Analyzing-MEG-data:--Example)
 
-**Panels**  
-* [Skull](https://github.com/pelednoam/mmvt/wiki/Skull-panel)
-
 **Gallery**  
 * [Videos](https://github.com/pelednoam/mmvt/wiki/Videos)

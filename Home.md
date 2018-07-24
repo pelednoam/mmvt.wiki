@@ -9,19 +9,18 @@ The visualization and exploration of neuroimaging data are important for the ana
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; MEG auditory evoked resposne and sensors [data](https://martinos.org/mne/stable/manual/sample_dataset.html) 
 <br><br>  
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.438343.svg)](https://doi.org/10.5281/zenodo.438343)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.438343.svg)](https://doi.org/10.5281/zenodo.438343)  
 
-[![Waffle.io - Columns and their card count](https://badge.waffle.io/pelednoam/mmvt.svg?columns=all)](https://waffle.io/pelednoam/mmvt)  
 <br><br> 
 
 ## Features
 
-The list of features can be found [here](https://github.com/pelednoam/mmvt/wiki/MMVT-features)
+The list of features can be found [here](https://github.com/pelednoam/mmvt/wiki/MMVT-features).
 
-A video of the features can be seen [here](https://www.youtube.com/watch?v=vPD4DorhMgA&t=9s)
+A video of the features can be seen [here](https://www.youtube.com/watch?v=vPD4DorhMgA&t=9s).
 
 ## Installation
-**Windows** [full guide](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide)
+**Windows** [full guide](https://github.com/pelednoam/mmvt/wiki/Windows-installation-full-guide).
 
 **Linux & Mac OS** [full guide](https://github.com/pelednoam/mmvt/wiki/Linux-and-OSX-Installation).
 
@@ -35,12 +34,12 @@ Beside of that, you can use the tool also on windows.
 We've imported [colin27](http://www.bic.mni.mcgill.ca/ServicesAtlases/Colin27Highres) into MMVT, and included data we morphed from a patient. The data includes recording from EEG, MEG, fMRI, and sEEG for the [MSIT](https://www.nature.com/articles/nprot.2006.48) task. The data can be downloaded from [here](https://www.dropbox.com/s/hpt5t9gt8migna8/colin27.zip?dl=0) (1GB). Extract the zip file in the mmvt_blend folder which was created in your mmvt_root folder. Then, open Blender, close the splash screen and open (File->open) colin's blend file (colin27_laus125.blend).
 
 * To learn more about the tool you can find several self-explanatory tasks for Colin27 data [here](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise).
-    - Step by step answers for the tasks can be found [here](https://docs.google.com/document/d/1FD2vA_eSbGMsZIxZs_8wAstyNN5QMYIxkV35jaj2qyM/edit?usp=sharing)
+    - Step by step answers for the tasks can be found [here](https://docs.google.com/document/d/1FD2vA_eSbGMsZIxZs_8wAstyNN5QMYIxkV35jaj2qyM/edit?usp=sharing).
 
 ## Blender shortcuts
 * Rotate the brain using the middle mouse button.
 * Select objects (electrodes / sensors / cortical lables) using the right mouse button. To select cortical labels you need to change first the view to "ROIs" in the Appearence panel.
-* Zoom in/out using the mouse scrolling
+* Zoom in/out using the mouse scrolling.
 
 ## Update the code
 
@@ -63,7 +62,13 @@ The program can be updated without using the "git pull" function.
 * MEG raw data (fif files)
 * FieldTrip (MATLAB software toolbox for neuroimaging analysis)  
 
-The users can also reprocess raw data using wrappers for FaFast and mne-python (a python package for sensor and source-space analysis of MEG and EEG data).
+The users can also reprocess raw data using wrappers for FaFast and mne-python (a python package for sensor and source-space analysis of MEG and EEG data).  
+
+## Issues
+We are using Waffle.io as a project management tool.  
+In case an issue is encountered please press the bar bellow to report about it.  
+<br>
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/pelednoam/mmvt.svg?columns=all)](https://waffle.io/pelednoam/mmvt)  
 <br><br><br><br>
 ___  
 

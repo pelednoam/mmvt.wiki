@@ -1,21 +1,33 @@
 
-<img src="https://cloud.githubusercontent.com/assets/1643819/24374566/5ce2dce4-1303-11e7-9b3a-c23448e5114e.gif" height=300/>  
-<img src="https://cloud.githubusercontent.com/assets/1643819/17341742/03e0af80-58c4-11e6-8587-125cde58e6b8.gif" height=300/>   
-<img src="https://cloud.githubusercontent.com/assets/1643819/17341466/c1ac0548-58c2-11e6-9736-a85163f80521.gif" height=300/>  
-<img src="https://cloud.githubusercontent.com/assets/1643819/17341371/4d3505de-58c2-11e6-8bae-91165c573a07.gif" height=300/> 
-
-
 ## Anatomy  
-<img src="https://user-images.githubusercontent.com/35853195/43093307-b5f1a15c-8e7d-11e8-8d0c-a3361a8be758.gif" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093311-b630189c-8e7d-11e8-9ecd-2e5458326ffe.png" width=336 height=189 />  
-<img src="https://user-images.githubusercontent.com/35853195/43093310-b6256078-8e7d-11e8-9cf9-f9ea746c3910.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093308-b60b1510-8e7d-11e8-9ce8-7d734a1a2540.gif" width=336 height=189 />  
-<img src="https://user-images.githubusercontent.com/35853195/43093313-b6698e60-8e7d-11e8-96c8-aa20773665b1.gif" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093312-b65a8668-8e7d-11e8-9f1c-fb7cf093e454.png" width=336 height=289 />  
+<img src="https://user-images.githubusercontent.com/35853195/43331989-fc897d28-9194-11e8-8a5b-33f65583394a.png" width=336 height=360 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43331990-fca3f50e-9194-11e8-87ae-fe045392aacc.png" width=336 height=360 />  
+<img src="https://user-images.githubusercontent.com/35853195/43331992-fd1e84cc-9194-11e8-86a2-4aaf404f1dd9.png" width=336 height=360 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43331987-fc6846d0-9194-11e8-8e0a-a0c5d918a3b0.png" width=336 height=360 />  
+<img src="https://user-images.githubusercontent.com/35853195/43331988-fc789d78-9194-11e8-84aa-36433a0679f3.png" width=336 height=90 />    
 <br><br>  
 
 ## Invasive Electrodes
-<img src="https://user-images.githubusercontent.com/35853195/43093353-d0fd721e-8e7d-11e8-921c-441ef471e5d6.gif" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43099321-d0744860-8e8f-11e8-9428-40b831749f8b.png" width=336 height=189 />  
-<img src="https://user-images.githubusercontent.com/35853195/43099320-d069fe8c-8e8f-11e8-9dd2-3e636fcddff0.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093352-d0eba084-8e7d-11e8-9791-c6e68311006a.png" width=336 height=189 /> 
-<img src="https://user-images.githubusercontent.com/35853195/43093350-d0c6b74c-8e7d-11e8-8cc7-76c97b48732e.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093351-d0d69dec-8e7d-11e8-8e7f-167e1061af89.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43332451-82c1f518-9196-11e8-8fb5-8ae75ced7408.jpeg" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43332461-83c32842-9196-11e8-89c3-4ba3dc66eaf0.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43332447-8276b576-9196-11e8-8470-c03c53ac16ab.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43332462-83e49ffe-9196-11e8-9efd-04f109e91124.png" width=336 height=189 /> 
+<img src="https://user-images.githubusercontent.com/35853195/43332461-83c32842-9196-11e8-89c3-4ba3dc66eaf0.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43332457-8346e570-9196-11e8-8da6-0987721cd907.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43332454-82ed28aa-9196-11e8-807a-98c353a48b77.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43332455-83162886-9196-11e8-9074-6e8e294aaa84.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43332459-83a03896-9196-11e8-9a3d-4dcc07906612.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43332448-82836136-9196-11e8-92cc-1d022571a0af.png" width=336 height=189 />  
+ 
 
 <br><br>  
 ## Connectivity  
-<img src="https://user-images.githubusercontent.com/35853195/43093333-c30c2772-8e7d-11e8-8459-8948303b9921.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093335-c3301d94-8e7d-11e8-9a81-6ccc988808e6.png" width=336 height=189 /> 
+<img src="https://user-images.githubusercontent.com/35853195/43093333-c30c2772-8e7d-11e8-8459-8948303b9921.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093335-c3301d94-8e7d-11e8-9a81-6ccc988808e6.png" width=336 height=189 />  
+<br><br>
+
+
+## MEG & EEG  
+<img src="https://user-images.githubusercontent.com/35853195/43333241-11c547f0-9198-11e8-9919-d82d21809f52.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43333242-11d8044e-9198-11e8-8b2a-56cd88d3b5e5.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43333245-127185a6-9198-11e8-8e52-d5e1d7b7c553.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43333243-11f1cff0-9198-11e8-8ff5-23d05e0f24d2.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43333244-1248b6d0-9198-11e8-9abf-4b75f1d3e488.png" width=336 height=189 />  
+<br><br>
+
+
+## Reports  
+<img src="https://user-images.githubusercontent.com/35853195/43093279-a3156992-8e7d-11e8-9125-dc2b8f0bfcaf.png" width=337 height=451 />  
+  
+<img src="https://user-images.githubusercontent.com/35853195/43093277-a2fb5b2e-8e7d-11e8-8131-a9ae4b4a6463.png" width=336 height=119 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093278-a3071b26-8e7d-11e8-8d95-fd5400bad8ad.png" width=336 height=119 />  
+<img src="https://user-images.githubusercontent.com/35853195/43093275-a2e747d8-8e7d-11e8-9e62-edf64ec87b7d.png" width=336 height=119 />

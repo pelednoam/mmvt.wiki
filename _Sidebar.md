@@ -24,5 +24,4 @@
 
 **Gallery**  
 * [Videos](https://github.com/pelednoam/mmvt/wiki/Videos)
-* [Gifs](https://github.com/pelednoam/mmvt/wiki/Gifs)
 * [Figures](https://github.com/pelednoam/mmvt/wiki/Figures)

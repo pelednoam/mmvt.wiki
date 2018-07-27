@@ -38,9 +38,17 @@ alt="Invasive Electrodes" width="426" height="227"/></a>
 alt="EEG Helmet" width="426" height="227"/></a>  
 
 [**Labels Connectivity**](https://www.youtube.com/watch?v=LjlNjHg1RQg)  
-<a href="https://www.youtube.com/watch?v=LjlNjHg1RQg" target="_blank"><img src="https://user-images.githubusercontent.com/35853195/43093181-5aa81010-8e7d-11e8-9ed2-5fbb21b9b0ec.png" alt="Labels Connectivity" width="426" height="227"/></a>  
+<a href="https://www.youtube.com/watch?v=LjlNjHg1RQg" target="_blank"><img src="https://user-images.githubusercontent.com/35853195/43330402-1c111f56-9191-11e8-8fa2-40704a71c070.png" alt="Labels Connectivity" width="426" height="227"/></a>  
 
 [**Skull Thickness**](https://www.youtube.com/watch?v=7UPv-0_uRbU)    
 <a href="https://www.youtube.com/watch?v=7UPv-0_uRbU" target="_blank"><img src="https://user-images.githubusercontent.com/35853195/43093184-5acf6c78-8e7d-11e8-9fe3-109410ef28b1.png" 
 alt="Skull Thickness" width="426" height="227"/></a>  
+
+[**ECOG**](https://www.youtube.com/watch?v=7UPv-0_uRbU)    
+<a href="https://www.youtube.com/watch?v=7UPv-0_uRbU" target="_blank"><img src="https://user-images.githubusercontent.com/35853195/43331032-d4125290-9192-11e8-9d6f-ff7200467cc4.JPG" 
+alt="ECOG" width="426" height="227"/></a>  
+
+[**Finding Electrodes in CT**](https://www.youtube.com/watch?v=7UPv-0_uRbU)    
+<a href="https://www.youtube.com/watch?v=7UPv-0_uRbU" target="_blank"><img src="(https://user-images.githubusercontent.com/35853195/43331033-d41d7486-9192-11e8-98c3-5fd67def8ec0.JPG" 
+alt="Finding Electrodes in CT" width="426" height="227"/></a>  
 

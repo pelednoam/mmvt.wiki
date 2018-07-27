@@ -49,6 +49,6 @@ alt="Skull Thickness" width="426" height="227"/></a>
 alt="ECOG" width="426" height="227"/></a>  
 
 [**Finding Electrodes in CT**](https://www.youtube.com/watch?v=7UPv-0_uRbU)    
-<a href="https://www.youtube.com/watch?v=7UPv-0_uRbU" target="_blank"><img src="(https://user-images.githubusercontent.com/35853195/43331033-d41d7486-9192-11e8-98c3-5fd67def8ec0.JPG" 
+<a href="https://www.youtube.com/watch?v=7UPv-0_uRbU" target="_blank"><img src="https://user-images.githubusercontent.com/35853195/43331033-d41d7486-9192-11e8-98c3-5fd67def8ec0.JPG" 
 alt="Finding Electrodes in CT" width="426" height="227"/></a>  
 

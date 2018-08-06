@@ -3,7 +3,39 @@
 
 <br>
 
-### _Appearance_ 
+[Appearance](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#appearance)  
+[Show Hide Brain](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#show-hide-brain)  
+[Selection](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#selection)  
+[Activity Maps](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#activity-maps)  
+[Colorbar](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#colorbar)  
+[fMRI](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#fmri)  
+[Where am I](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#where-am-i)  
+[Play](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#play)  
+[Filter Number of Curves](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#filter-number-of-curves)  
+[Freeview](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#freeview)  
+[Render](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#render)  
+[Search Panel](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#search-panel)  
+[Load Results](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#load-results)   
+[Transparency](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#transparency)  
+[Data in Vertex](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#data-in-vertex)  
+[Slicer](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#slicer)  
+[Cortical Labels](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#cortical-labels)  
+[Scripts](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#scripts)  
+[Stream](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#stream)  
+[Electrodes](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#electrodes)  
+[Import Objects and Data](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons/_edit#import-objects-and-data)
+
+<br>
+
+***
+
+<br>
+
+### _Appearance_  
+
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738256-fd64e4e4-9991-11e8-8284-4b10a74d3be0.png' width=400>
 
 * **Activity maps** – The whole brain is one object. 
 
@@ -35,7 +67,11 @@
 
  <br>
 
-### _Show Hide Brain_ 
+### _Show Hide Brain_  
+
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738257-fd7188c0-9991-11e8-8d43-6852760d6055.png' width=400>
 
 * **Hide Left** – Hide/Show left hemisphere. 
 
@@ -79,7 +115,11 @@
 
 ### _Selection_ 
 
-* **List** – Selects the condition that will be displayed. 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738258-fd8044c8-9991-11e8-880e-272b53592fff.png' width=400>
+
+* **List (Conditions)** – Selects the condition that will be displayed. 
 
 * **Cortical Labels** – Selects all ROIs.  
 
@@ -113,6 +153,11 @@
 
 ### _Activity Maps_  
 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738260-fd988966-9991-11e8-8cb2-20a7ab14ca49.png' width=400>
+<img src='https://user-images.githubusercontent.com/35853195/43738259-fd8bf62e-9991-11e8-9020-54b44d21d9a6.PNG' width=400>
+
 * **Threshold** – Sets the threshold to plot the activity. 
 
 * **Set Time** – Sets the time to plot the activity. 
@@ -121,7 +166,7 @@
 
 * **Color ROIs Homogeneously** – Plots each cortical ROI as an object. 
 
-* **List** – Selects the condition to plot the MEG labels activity. 
+* **List (Conditions)** – Selects the condition to plot the MEG labels activity. 
 
 * **Plot MEG** - Plots MEG activity. 
 
@@ -137,27 +182,27 @@
 
 * **Min** - Max Percentile – Sets the percentiles that are being used to calculate the min & max colorbar’s values. 
 
-* **List** – Selects the condition to plot the MEG labels activity. 
+* **List (Conditions)** – Selects the condition to plot the MEG labels activity. 
 
 * **Plot MEG Labels** – Plots the MEG Labels activity according the selected condition. 
 
-* **List** – Selects the contrast to plot the fMRI activity. 
+* **List (Contrasts)** – Selects the contrast to plot the fMRI activity. 
 
 * **Plot fMRI File** – Plots the fMRI activity according the selected condition. 
 
-* **List** – Selects the condition to plot the MEG sensors activity. 
+* **List (Conditions)** – Selects the condition to plot the MEG sensors activity. 
 
 * **Plot MEG Sensors** – Plots the MEG sensors activity according the selected condition. 
 
-* **List** – Selects the condition to plot the EEG sensors activity. 
+* **List (Conditions)** – Selects the condition to plot the EEG sensors activity. 
 
 * **Plot EEG sensors** – Plots the EEG sensors activity according the selected condition. 
 
-* **List** – Selects the condition to plot the electrodes activity. 
+* **List (Conditions)** – Selects the condition to plot the electrodes activity. 
 
 * **Plot Electrodes** – Plots the electrodes activity according the selected condition. 
 
-* **List** – Selects the file to color manually. 
+* **List (files)** – Selects the file to color manually. 
 
 * **Color Manually** – Colors according the selected file. 
 
@@ -171,7 +216,11 @@
 
 ### _Colorbar_ 
 
-* **List** – Selects the colorbar color palette. 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738261-fdad6c46-9991-11e8-84ed-0dee269edcad.png' width=400>
+
+* **List (Palettes)** – Selects the colorbar color palette. 
 
 * **Title** – Renames the colorbar title is the display area. 
 
@@ -191,7 +240,11 @@
 
 ### _Fmri_ 
 
-* **List** – Selects the contrast for the cluster analysis.  
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738262-fdbd500c-9991-11e8-837c-ec13dafb8eae.PNG' width=400>
+
+* **List (Contrast)** – Selects the contrast for the cluster analysis.  
 
 * **List of Clusters** – Displays a list of clusters. The list can be sorted and refined by the parameters below. Each cluster can be chosen to show detailed information below. 
 
@@ -227,6 +280,10 @@
 
 ### _Where Am I_
 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738263-fdd10728-9991-11e8-8765-a22831bdf154.png' width=400>
+
 * **Tkreg Ras (Surface)** – Sets the cursor according to Free Surfers x, y, z tkreg coordinates.  
 
 * **Mni305** - Sets the cursor according to x, y, z tmni305 coordinates (same as RAS coordinates in Free Surfer). 
@@ -237,7 +294,7 @@
 
 * **Find Closest Object** – Finds the closest object to the cursor. 
 
-* **List** – List of different atlases. 
+* **List (Atlas)** – List of different atlases. 
 
 * **Find Closest Label** – Finds the closest label to the cursor according to the chosen atlas above. 
 
@@ -251,13 +308,17 @@
 
 ### _Play_ 
 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738264-fde08e3c-9991-11e8-8a43-195158f17cc4.PNG' width=400>
+
 * **From** – Sets the starting time point of the activity.  
 
 * **To** – Sets the ending time point of the activity.  
 
 * **Dt** –  transition 
 
-* **List** – Chooses the displayed modality. 
+* **List (Modality)** – Chooses the displayed modality. 
 
 * **Play Buttons**
 
@@ -278,7 +339,11 @@
 
 ### _Filter Number of Curves_ 
 
-* **List** - Selects the condition that will be displayed. 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738266-fdeda2ac-9991-11e8-8b1b-f990e2fdc660.png' width=400>
+
+* **List (Conditions)** - Selects the condition that will be displayed. 
 
 * **Top K** – Sets the top curves number. 
 
@@ -300,13 +365,17 @@
 
 * **Show One by One** – Shows each curve separately. 
 
-* **List** – List of the filtered curves. 
+* **List (Curves)** – List of the filtered curves. 
 
 * **Filter Curves** – Filters curves by name or first letters. 
 
  <br>
 
 ### _Freeview_ 
+
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738267-fdfad026-9991-11e8-84a4-3fc3487f71c7.png' width=400>
 
 * **Load fMRI** – Loads the volumetric fMRI data into Freeview. 
 
@@ -326,6 +395,10 @@
 
 ### _Render_ 
 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738268-fe081d8a-9991-11e8-8248-0d85c208dbb4.PNG' width=400>
+
 * **Save Image** – Saves an image of the brain area.  
 
 * **Save all Perspectives** – Saves all the major perspectives of the brain (Anterior, Inferior, Superior, Posterior, Left, Right, Medial). 
@@ -344,7 +417,7 @@
 
 * **Folder Path** – Sets the saved images location. 
 
-* **List** – Sets the image file type. 
+* **List (File Type)** – Sets the image file type. 
 
 * **Camera View** – Switches the appearance into Rendered Brain mode and captures all the presented objects in the camera view. 
 
@@ -376,11 +449,17 @@
 
 ### _Search Panel_ 
 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738269-fe1438b8-9991-11e8-9403-05be862e4309.PNG' width=400>
+
 Searches all objects types in MMVT. 
 
  <br>
 
 ### _Load Results_ 
+
+<img src='https://user-images.githubusercontent.com/35853195/43738270-fe22f4d4-9991-11e8-94d9-4872ad9bdeb0.PNG' width=400>
 
 * **Load stc File** – Loads an MNE source estimate file. 
 
@@ -391,6 +470,10 @@ Searches all objects types in MMVT.
 <br> 
 
 ### _Transparency_ 
+
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738271-fe305566-9991-11e8-8c99-cc43ffca534a.PNG' width=400>
 
 *Works only in rendered brain. 
 
@@ -408,7 +491,11 @@ Shows the value in the selected vertice.
 
 ### _Slicer_ 
 
-* **List** – Sets the slicing axis. 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738272-fe3ecf92-9991-11e8-9ebf-c8b4744cd89f.png' width=400>
+
+* **List (Axis)** – Sets the slicing axis. 
 
 * **Slice Brain** – Slices the brain according to the axis and the cross position. 
 
@@ -440,9 +527,13 @@ Shows the value in the selected vertice.
 
 ### _Cortical Labels_  
 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738273-fe4d5918-9991-11e8-904a-f08ed16e33a9.PNG' width=400>
+
 * **Cortical Labels Data:** 
 
-    * **List** - Selects labels file from the subject’s labels folder: 
+    * **List (Labels)** - Selects labels file from the subject’s labels folder: 
 
        ../mmvt_root/mmvt_blend/colin27/labels/labels_data 
 
@@ -458,11 +549,11 @@ Shows the value in the selected vertice.
 
 * **Contours:**
 
-    * **List** – Selects the atlas to plot the labels contour. 
+    * **List (Atlas)** – Selects the atlas to plot the labels contour. 
 
     * **Plot Contours** – Plots the labels contours according the selected atlas above. 
 
-    * **List** – List of all labels names. Plots selected label contour. 
+    * **List (Labels)** – List of all labels names. Plots selected label contour. 
 
 * **Creating a New Label:** 
 
@@ -480,7 +571,11 @@ Shows the value in the selected vertice.
 
 ### _Scripts_ 
 
-* **List** – List of script in the folder: ?? 
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738274-fe5fbd24-9991-11e8-880a-bfbaefeb2758.PNG' width=400>
+
+* **List (Scripts)** – List of script in the folder: ..\mmvt_root\mmvt-code\src\examples\scripts
 
 * **Run Script** – Runs the selected script above. 
 
@@ -488,7 +583,11 @@ Shows the value in the selected vertice.
 
 ### _Stream_  
 
-* **List** – Streaming types  
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738275-fe6d0ccc-9991-11e8-9d50-ef20f0499775.PNG' width=400>
+
+* **List (Streaming)** – Streaming types.  
 
 * **Edit Settings** – Edits streaming setting. 
 
@@ -504,9 +603,13 @@ Shows the value in the selected vertice.
 
 ### _Electrodes_
 
-* **List** – Selects leads name. 
+<br>
 
-* **List** – Selects each electrode on the selected lead. 
+<img src='https://user-images.githubusercontent.com/35853195/43738253-fd394014-9991-11e8-94fa-3355a3d87b1d.PNG' width=400>
+
+* **List (Leads)** – Selects leads name. 
+
+* **List (Electrodes)** – Selects each electrode on the selected lead. 
 
 * **Display Window** – Shows the regions names and the probabilities for where the signals coming from. 
 
@@ -535,6 +638,11 @@ Shows the value in the selected vertice.
  <br>
 
 ### _Import Objects and Data_
+
+<br>
+
+<img src='https://user-images.githubusercontent.com/35853195/43738255-fd55aaa6-9991-11e8-825d-bd71ea76e497.PNG' width=400>
+<img src='https://user-images.githubusercontent.com/35853195/43738254-fd46b37a-9991-11e8-94db-63d2369e3bee.PNG' width=400>
  
 * **Update MMVT** – Updates the tool with the latest version. 
 
@@ -552,7 +660,7 @@ Shows the value in the selected vertice.
 
 * **Electrodes’ Radius** – Sets the electrodes/spheres radius. 
 
-* **List** – Selects the electrodes position file. 
+* **List (Electrodes File)** – Selects the electrodes position file. 
 
 * **Bipolar** – Sets whether the electrodes are bipolar or not.  
 
@@ -566,7 +674,7 @@ Shows the value in the selected vertice.
 
 **MEG Source Estimate** 
 
-* **List** – Selects the source estimated evoked response.  
+* **List (Evoked Response)** – Selects the source estimated evoked response.  
 
 * **Add MEG Data to Brain** – Adds the evoked data.  
 
@@ -582,7 +690,7 @@ Shows the value in the selected vertice.
 
 * **Import MEG Sensors** – Imports MEG Sensors objects. 
 
-* **List** 
+* **List (MEG Sensors)** 
 
 * **Add data to MEG Sensors** – Adds MEG sensors data.
  
@@ -590,7 +698,7 @@ Shows the value in the selected vertice.
 
 * **Import EEG Sensors** – Imports EEG Sensors objects. 
 
-* **List**
+* **List (EEG Sensors)**
 
 * **Add data to EEG** - Adds MEG sensors data. 
 
@@ -598,7 +706,9 @@ Shows the value in the selected vertice.
 
 ### _Connections_ 
 
-* **List** – Selects the connectivity file. 
+<br>
+
+* **List (Connectivity)** – Selects the connectivity file. 
 
 * **Check Connections** – Checks the connections number above the threshold. 
 
@@ -606,9 +716,9 @@ Shows the value in the selected vertice.
 
 * **Threshold** – Sets the threshold to calculate the connections number. 
 
-* **List** – Selects the method used to calculate the number of connections using the threshold 
+* **List (Methods)** – Selects the method used to calculate the number of connections using the threshold 
 
-* **List** – Displays the connections within/between hemispheres. 
+* **List (Connections)** – Displays the connections within/between hemispheres. 
 
 * **Filter Nodes** – Hides all the nodes with no edges. 
 

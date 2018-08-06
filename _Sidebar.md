@@ -1,8 +1,6 @@
 **General**  
 * [Home](https://github.com/pelednoam/mmvt/wiki)
 * [MMVT features](https://github.com/pelednoam/mmvt/wiki/MMVT-features)
-* [Colin27 exercise](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise)
-* [Colin27 exercise - answers](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise---answers)
 * [Common installation issues](https://github.com/pelednoam/mmvt/wiki/Problems-with-running-the-setup)
 
 **Windows Installation**  
@@ -14,13 +12,17 @@
 * [Without Anaconda](https://github.com/pelednoam/mmvt/wiki/Linux-Mac-python-installation-without-Anaconda)
 * [Before installation on Ubuntu](https://github.com/pelednoam/mmvt/wiki/What-you-should-do-before-installing-MMVT-(and-FreeSurfer)-on-Ubuntu)
 
-
 **PreProcessing**  
 * [Anatomy preprocessing](https://github.com/pelednoam/mmvt/wiki/Anatomy-preprocessing)
 * [Connectivity preprocessing](https://github.com/pelednoam/mmvt/wiki/Connectivity-preprocessing)
 * [fMRI PET preprocessing](https://github.com/pelednoam/mmvt/wiki/fMRI-PET-preprocessing)
 * [MEG preprocessing](https://github.com/pelednoam/mmvt/wiki/MEG-preprocessing)
   * [Example](https://github.com/pelednoam/mmvt/wiki/Analyzing-MEG-data:--Example)
+
+**Tutorials**  
+* [Interface Buttons and Controls](https://github.com/pelednoam/mmvt/wiki/Interface-Buttons-and-Controls)  
+* [Colin27 exercise](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise)  
+* [Colin27 exercise - answers](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise---answers)  
 
 **Gallery**  
 * [Videos](https://github.com/pelednoam/mmvt/wiki/Videos)

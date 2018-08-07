@@ -202,6 +202,8 @@
 
 * **Plot Electrodes** – Plots the electrodes activity according the selected condition. 
 
+* **Min - Max Percentile** – Sets the percentiles that are being used to calculate the min & max colorbar’s values. 
+
 * **List (files)** – Selects the file to color manually. 
 
 * **Color Manually** – Colors according the selected file. 

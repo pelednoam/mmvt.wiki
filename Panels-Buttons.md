@@ -166,7 +166,9 @@
 
 * **Color ROIs Homogeneously** – Plots each cortical ROI as an object. 
 
-* **List (Conditions)** – Selects the condition to plot the MEG labels activity. 
+_**MEG**_
+
+* **List (Conditions)** – Selects the condition to plot the MEG activity. 
 
 * **Plot MEG** - Plots MEG activity. 
 
@@ -184,25 +186,51 @@
 
 * **List (Conditions)** – Selects the condition to plot the MEG labels activity. 
 
+_**MEG Labels**_
+
 * **Plot MEG Labels** – Plots the MEG Labels activity according the selected condition. 
 
 * **List (Contrasts)** – Selects the contrast to plot the fMRI activity. 
+
+_**fMRI**_
 
 * **Plot fMRI File** – Plots the fMRI activity according the selected condition. 
 
 * **List (Conditions)** – Selects the condition to plot the MEG sensors activity. 
 
+_**MEG Sensors**_
+
 * **Plot MEG Sensors** – Plots the MEG sensors activity according the selected condition. 
 
 * **List (Conditions)** – Selects the condition to plot the EEG sensors activity. 
+
+_**EEG Sensors**_
 
 * **Plot EEG sensors** – Plots the EEG sensors activity according the selected condition. 
 
 * **List (Conditions)** – Selects the condition to plot the electrodes activity. 
 
+_**Electrodes**_
+
 * **Plot Electrodes** – Plots the electrodes activity according the selected condition. 
 
-* **Min - Max Percentile** – Sets the percentiles that are being used to calculate the min & max colorbar’s values. 
+* **Min - Max Percentile** – Sets the percentiles that are being used to calculate the min & max colorbar’s values.
+
+_**Connectivity**_
+
+* **Plot Connections** – Plots the connections value. 
+
+* **Hide Connections Under Threshold** – Hides the connections under the threshold. 
+
+_**Connectivity Degree**_ 
+
+* **List** – Connectivity degree files. 
+
+* **Threshold** – Sets the connectivity degree threshold. 
+
+* **Use Connectivity Absolute Value** - Sets the connectivity degree threshold according to absolute value.
+
+_**Color Manually**_
 
 * **List (files)** – Selects the file to color manually. 
 
@@ -224,7 +252,7 @@
 
 * **List (Palettes)** – Selects the colorbar color palette. 
 
-* **Title** – Renames the colorbar title is the display area. 
+* **Title** – Renames the colorbar's title in the display area. 
 
 * **Min** – Sets the minimum value of the colorbar. 
 

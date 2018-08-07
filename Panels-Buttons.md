@@ -264,7 +264,7 @@ _**Color Manually**_
 
 * **Lock Values** – Locks the colorbar values. 
 
-* **Update Location** – Centers the colorbar position the display area. 
+* **Update Location** – Centers the colorbar position in the display area. 
 
  <br>
 

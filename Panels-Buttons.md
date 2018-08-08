@@ -278,7 +278,7 @@ _**Color Manually**_
 
 * **List of Clusters** – Displays a list of clusters. The list can be sorted and refined by the parameters below. Each cluster can be chosen to show detailed information below. 
 
-* **Sort** – Sorts the clusters list by either t-value or size. 
+* **Sort** – Sorts the clusters list by either t-value, size or name. 
 
 * **Refine Clusters** – Opens further options to refine the clusters list. 
 
@@ -286,11 +286,11 @@ _**Color Manually**_
 
 * **Clusters size Threshold** – Sets the threshold for the size to sort the clusters list. 
 
-* **Starts With** – Find clusters by name or the few first letters that their name starts with. 
+* **Starts With** – Finds clusters by name or the few first letters that their name starts with. 
 
-* **Left Hemisphere** – Show only the clusters in the list from the left hemisphere. 
+* **Left Hemisphere** – Shows only the clusters in the list from the left hemisphere. 
 
-* **Right Hemisphere** – Show only the clusters in the list from the Right hemisphere. 
+* **Right Hemisphere** – Shows only the clusters in the list from the Right hemisphere. 
 
 * **Plot Clusters Contours** – Plots the label contours of the selected clusters. 
 

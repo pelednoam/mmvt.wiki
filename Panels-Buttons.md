@@ -292,9 +292,11 @@ _**Color Manually**_
 
 * **Right Hemisphere** – Shows only the clusters in the list from the Right hemisphere. 
 
+* **Only with Electrodes** – Shows only clusters with electrodes. 
+
 * **Plot Clusters Contours** – Plots the label contours of the selected clusters. 
 
-* **Color pallet** - Sets the color to plot the labels contours 
+    **Color pallet** - Sets the color to plot the labels contours. 
 
 * **Listen to Left Clicks** – Finds and selects the closest cluster to the cursor each time left mouse clicked. 
 
@@ -346,7 +348,7 @@ _**Color Manually**_
 
 * **To** – Sets the ending time point of the activity.  
 
-* **Dt** –  transition 
+* **Dt** –  Transition. 
 
 * **List (Modality)** – Chooses the displayed modality. 
 

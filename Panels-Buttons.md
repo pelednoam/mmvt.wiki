@@ -587,6 +587,8 @@ Shows the value in the selected vertice.
 
     * **List (Labels)** – List of all labels names. Plots selected label contour. 
 
+    * **Filter** - Filters the labels list by a regular expression. 
+
 * **Creating a New Label:** 
 
     * **Text Area** - Creates the labels name. 

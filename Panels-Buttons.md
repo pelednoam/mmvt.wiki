@@ -451,31 +451,32 @@ _**Color Manually**_
 
 * **List (File Type)** – Sets the image file type. 
 
+* **View Distance** – Changes the distance of the 3D brain modal from the front (changes the size of the brain). Same can be done by scrolling the MMB. 
+
+* **Resolution** – Sets the resolution of the image. 
+
+* **Black/White** – Sets the background color of the brain & colorbar. 
+
 * **Camera View** – Switches the appearance into Rendered Brain mode and captures all the presented objects in the camera view. 
 
    *After pressing the button more settings regarding the camera view are opened and the button changes its name to ‘Object View’. 
 
    * **Object View** – Exits the camera mode. 
 
-   * **Quality** – Sets the resolution of the image (size of the image file). 
 
-   * **Render** – Saves the image in the subjects ‘figures’ folder. 
+   * **Render image (changed from save image)** – Saves the image in the subjects ‘figures’ folder. 
 
-       Example: ..mmvt_root/mmvt_blend/colin27/figures 
+       Example: ..mmvt_root/mmvt_blend/colin27/figures
 
-   * **Background rendering** – Renders via another Blender in the background.  
+   * **Quality** – Sets the image resolution (size of the image file).   
 
    * **Lighting** – Changes the light levels.  
 
        *Tip: Very useful when rendering with white background. Lower the light level to have a better contrast. 
 
+   * **Background rendering** – Renders via another Blender in the background. 
+
    * **Show Camera Props** – Opens fields to change the axis value of the camera view. 
-
-* **View Distance** – Changes the distance of the 3D brain modal from the front (changes the size of the brain). Same can be done by scrolling the MMB. 
-
-* **Resolution** – Sets the resolution of the image. 
-
-* **Black/White** – Sets the background color of the brain & colorbar. 
 
 <br> 
 

@@ -578,7 +578,9 @@ Shows the value in the selected vertice.
 
     * **Plot Labels** – Plots labels on the brain. 
    
-* **Load Labels File** – Loads labels data file (npz/mat). 
+    * **Load Labels File** – Loads labels data file (npz/mat). 
+
+* **Plot Labels as Contour** – Plots the labels as contours only. 
 
 * **Contours:**
 
@@ -591,6 +593,8 @@ Shows the value in the selected vertice.
     * **Filter** - Filters the labels list by a regular expression. 
 
 * **Creating a New Label:** 
+
+    * **Plot a Label** – Plots label files of MNE type. 
 
     * **Text Area** - Creates the labels name. 
 
@@ -641,6 +645,8 @@ Shows the value in the selected vertice.
 <br>
 
 <img src='https://user-images.githubusercontent.com/35853195/43738253-fd394014-9991-11e8-94fa-3355a3d87b1d.PNG' width=400>
+
+* **List** - List of electrodes labeling type. 
 
 * **List (Leads)** – Selects leads name. 
 
@@ -713,19 +719,19 @@ Shows the value in the selected vertice.
 
 * **Add MEG Data to Brain** – Adds the evoked data.  
 
-* **Labels**   
+* **Add Data to Labels **
+
+* **Add Condition Difference Data**
 
 * **Overwrite** – Overwrites the existing evoked data. 
 
 * **Import Unknown** – Imports the data of all unknown labels. 
 
-* **Diff** 
-
 **MEG Sensors** 
 
 * **Import MEG Sensors** – Imports MEG Sensors objects. 
 
-* **List (MEG Sensors)** 
+* **List (MEG Sensors)** - Selects the MEG sensors data file. 
 
 * **Add data to MEG Sensors** – Adds MEG sensors data.
  
@@ -733,9 +739,9 @@ Shows the value in the selected vertice.
 
 * **Import EEG Sensors** – Imports EEG Sensors objects. 
 
-* **List (EEG Sensors)**
+* **List (EEG Sensors)** - Selects the EEG sensors data file.
 
-* **Add data to EEG** - Adds MEG sensors data. 
+* **Add data to EEG** - Adds EEG sensors data. 
 
  <br>
 
@@ -751,9 +757,11 @@ Shows the value in the selected vertice.
 
 * **Threshold** – Sets the threshold to calculate the connections number. 
 
-* **List (Methods)** – Selects the method used to calculate the number of connections using the threshold 
+* **List (Methods)** – Selects the method used to calculate the number of connections using the threshold.
 
 * **List (Connections)** – Displays the connections within/between hemispheres. 
+
+* **Filter Connections**
 
 * **Filter Nodes** – Hides all the nodes with no edges. 
 

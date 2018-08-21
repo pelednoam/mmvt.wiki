@@ -1,5 +1,6 @@
 
 ## Anatomy  
+<img src="https://user-images.githubusercontent.com/35853195/44421195-d5a18f80-a54d-11e8-95de-b3c3e88235b2.jpeg" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/44420763-cec64d00-a54c-11e8-8184-0b0735102c23.jpg" width=336 height=189 />  
 <img src="https://user-images.githubusercontent.com/35853195/43331989-fc897d28-9194-11e8-8a5b-33f65583394a.png" width=336 height=360 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43331990-fca3f50e-9194-11e8-87ae-fe045392aacc.png" width=336 height=360 />  
 <img src="https://user-images.githubusercontent.com/35853195/43331992-fd1e84cc-9194-11e8-86a2-4aaf404f1dd9.png" width=336 height=360 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43331987-fc6846d0-9194-11e8-8e0a-a0c5d918a3b0.png" width=336 height=360 />  
 <img src="https://user-images.githubusercontent.com/35853195/43331988-fc789d78-9194-11e8-84aa-36433a0679f3.png" width=336 height=90 />    
@@ -16,7 +17,8 @@
 
 <br><br>  
 ## Connectivity  
-<img src="https://user-images.githubusercontent.com/35853195/43093333-c30c2772-8e7d-11e8-8459-8948303b9921.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093335-c3301d94-8e7d-11e8-9a81-6ccc988808e6.png" width=336 height=189 />  
+<img src="https://user-images.githubusercontent.com/35853195/43093333-c30c2772-8e7d-11e8-8459-8948303b9921.png" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/43093335-c3301d94-8e7d-11e8-9a81-6ccc988808e6.png" width=336 height=189 />   
+<img src="https://user-images.githubusercontent.com/35853195/44420739-bc4c1380-a54c-11e8-8137-95ad4c67ef54.jpg" width=336 height=189 /> &nbsp; <img src="https://user-images.githubusercontent.com/35853195/44420716-b1917e80-a54c-11e8-87e1-c9f14365f8ad.jpg" width=336 height=189 />  
 <br><br>
 
 

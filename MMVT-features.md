@@ -51,7 +51,7 @@
 
 ### Connectivity
 * Calculate connectivity between fMRI/MEG cortical labels and interactively visualize it on the 3D brain. 			
-* Calculate connectivity between invasive electrodes and interactively visualize it on the 3D brain
+* Calculate connectivity between invasive electrodes and interactively visualize it on the 3D brain.
 * Calculate degree of connectivity fMRI/MEG cortical labels and interactively visualize it.
 
 ### Render

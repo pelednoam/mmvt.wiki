@@ -21,7 +21,7 @@
 
 **Tutorials**  
 * [Interface Controls](https://github.com/pelednoam/mmvt/wiki/Interface-Controls)  
-* [Panels Buttons](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons)  
+* [Panel Buttons](https://github.com/pelednoam/mmvt/wiki/Panels-Buttons)  
 * [Colin27 exercise](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise)  
 * [Colin27 exercise - answers](https://github.com/pelednoam/mmvt/wiki/Colin27-exercise---answers)  
 

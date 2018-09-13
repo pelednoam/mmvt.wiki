@@ -3,6 +3,7 @@
 - Download the latest stable [Blender](https://www.blender.org/). 
 - Create a folder named "mmvt_root"
 - Go to the mmvt_root folder, and clone the MMVT code: git clone https://github.com/pelednoam/mmvt.git
+- Rename the new mmvt folder to mmvt_code (not mandatory)
 - If you're already using python 3.6 and above, you can just use your current installation. If not, it's recommended to install [Anaconda](https://www.anaconda.com/download/), python 3.x version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Linux-Mac-python-installation-without-Anaconda).
 - In case you want to reconstruct your own subjects or view your data also in slices mode, you should install the dev version of [Freesurfer](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall) (look for Development Version). After that, source Freesurfer (if you have access to the Martinos center cluster, you should just source the dev version: source /usr/local/freesurfer/nmr-dev-env)
 - Before running the mmvt setup, be sure that by typing 'python' in the terminal you are running python 3.4 and above. You can also create an alias to python 3

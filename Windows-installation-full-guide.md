@@ -1,26 +1,34 @@
 ### Installation steps:
-- Download and install the latest stable (2.79a) [Blender](https://download.blender.org/release/Blender2.79/blender-2.79a-windows64.msi).
-- If you don't have git installed, install it from [here](https://git-scm.com/download/win).
+- Download and install the latest stable [Blender (2.7pb)](https://www.blender.org/download/).
+- Download and install [Git](https://git-scm.com/download/win). 
+- Download and install [Anaconda python 3.6](https://www.anaconda.com/download/#windows).  
+  If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Windows-Installation-without-Anaconda). 
 - Create a folder named "mmvt_root".
 - Open the git application - Git CMD.
 - From the command line, go to the mmvt_root folder:
   1) Copy the folder path. <br>
      Example: `c:\Users\Jhon\Desktop\mmvt_root`   
-  2) In the Git CMD terminal type the letters: cd hit space and paste the folder. <br>
+  2) In the Git CMD terminal type the letters: cd hit space and paste the folders path. <br>
      Example: `cd c:\Users\Jhon\Desktop\mmvt_root` 
-- Clone the MMVT code to the new line opened in the terminal: `git clone https://github.com/pelednoam/mmvt.git`. 
+- Clone the MMVT code in the new line opened in the Git CMD.  
+  Type: `git clone https://github.com/pelednoam/mmvt.git`. 
 - A folder named "mmvt" will be created under the mmvt_root folder. Rename it to mmvt_code folder.
-- Install [Anaconda](https://www.anaconda.com/download/#windows) (recommended), python 3.6 version. If you prefer to install only the necessary libraries, you can take a look [here](https://github.com/pelednoam/mmvt/wiki/Windows-Installation-without-Anaconda).
-- Open the "Anaconda Prompt" application. Go to the mmvt_code folder by using the cd command and run the mmvt setup:
-`python -m src.setup`.
-- **When the setup ends a message with directions will appear in the terminal. Please follow the instructions to complete the setup**. Here is an example of such a message:
+- Open the "Anaconda Prompt" application. Go to the mmvt_code folder by using the cd command.  
+  Example: `C:\Users\Jhon\mmvt_root\mmvt_code`  
+- Run the mmvt setup.  
+  Type: `python -m src.setup`.  
+- Go to the Windows menu and search for 'cmd'. Right click on the icon and choose 'run as administrator' (same as step one in the message that appears when the setup ends).
+ 
+<br>  
 
-Sorry, automatically installing external python libs in python will be implemented in the future.
-Meanwhile, you can do the following:
-1) Open a terminal window as administrator: Right click on the "Command Prompt" shortcut from the start menu and choose "Run as administrator"
-2) Change the directory to "C:\Program Files\Blender Foundation\Blender\2.79\python".
-3) Run "bin\python.exe C:\Users\Jhon\Desktop\mmvt\mmvt_root\mmvt_code\resources\get-pip.py"
-4) Run "Scripts\pip install matplotlib zmq pizco scipy mne joblib tqdm nibabel pdfkit decorator Pillow scikit-learn gitpython"
+- **When the setup ends a message with directions will appear in the terminal. Please follow the instructions to complete the setup**.  
+Here is an example of such a message:  <br><br>
+_Sorry, automatically installing external python libs in python will be implemented in the future.
+Meanwhile, you can do the following:_  
+  _1) Open a terminal window as administrator: Right click on the "Command Prompt" shortcut from the start menu and choose "Run as administrator"_  
+  _2) Change the directory to "C:\Program Files\Blender Foundation\Blender\2.79\python"._  
+  _3) Run "bin\python.exe C:\Users\Jhon\Desktop\mmvt\mmvt_root\mmvt_code\resources\get-pip.py"_  
+  _4) Run "Scripts\pip install matplotlib zmq pizco scipy mne joblib tqdm nibabel pdfkit decorator Pillow scikit-learn gitpython"_
 
 
 ### The setup script steps:

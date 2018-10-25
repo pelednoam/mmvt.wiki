@@ -644,15 +644,18 @@ Shows the value in the selected vertice.
 
 <br>
 
-<img src='https://user-images.githubusercontent.com/35853195/43738253-fd394014-9991-11e8-94fa-3355a3d87b1d.PNG' width=400>
-
-* **List** - List of electrodes labeling type. 
+<img src='https://user-images.githubusercontent.com/35853195/47524615-0d3bf900-d869-11e8-806d-be7d4f8bb178.png' width=400>
 
 * **List (Leads)** – Selects leads name. 
 
 * **List (Electrodes)** – Selects each electrode on the selected lead. 
 
 * **Display Window** – Shows the regions names and the probabilities for where the signals coming from. 
+ 
+* **Show Labels** - Shows the label of each electrode.  
+    *Shows only the selcted electrode in orange color. To see all the labels in orange color go to the Selection Panel, 
+     make sure the first item is set to "All conditions", and click on the Electrodes button.  
+    *The labels will not be shown when saving an image. The only way to see them is by capturing the screen.  
 
 * **Show Only the Current Lead** – Shows only the last selected leads. 
 

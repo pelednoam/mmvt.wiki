@@ -1,6 +1,6 @@
 
 ### Installation steps:
-- Download the latest stable [Blender](https://www.blender.org/). 
+- Download and install the latest stable [Blender (2.79b)](https://www.blender.org/download/). 
 - Create a folder named "mmvt_root"
 - Go to the mmvt_root folder, and clone the MMVT code: git clone https://github.com/pelednoam/mmvt.git
 - Rename the new mmvt folder to mmvt_code (not mandatory)

@@ -71,7 +71,7 @@
 
 <br>
 
-<img src='https://user-images.githubusercontent.com/35853195/43738257-fd7188c0-9991-11e8-8d43-6852760d6055.png' width=400>
+<img src='https://user-images.githubusercontent.com/35853195/47578181-b7258f00-d916-11e8-9fdd-6319d75773a7.png' width=400>
 
 * **Hide Left** – Hide/Show left hemisphere. 
 
@@ -101,11 +101,13 @@
 
 * **Rotate The Brain** – When the box is checked the brain starts to rotate according the values that were set to the x,y,x axis below the check box. 
 
+* **X,Y,Z**– Sets the value of the x,y,z axis for the brain rotation (The brain rotation starts after checking the ‘Rotate The Brain’ check box). 
+
+* **Rotate Full 360 deg** - Rotates the brain 360 deg and stops when done.
+
 * **Save an Image Each Rotation** – Saves an image each rotation according the values that were set to the x,y,x axis below the check box. 
     The pictures are saved inside the ‘figures’ folder under the subjects’ name folder.  
     Example:  ..\ mmvt\mmvt_root\mmvt_blend\colin27\figures  
-
-* **X,Y,Z**– Sets the value of the x,y,z axis for the brain rotation (The brain rotation starts after checking the ‘Rotate The Brain’ check box). 
 
 * **Center View** – Moves the brain back to the center of the window.  
 

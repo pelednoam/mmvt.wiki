@@ -1,5 +1,7 @@
-If you have problems installing the guest:
-
+If you have problems installing the guest additions, in the terminal run:
+sudo apt-get update
+sudo apt-get install build-essential gcc make perl dkms
+reboot
 
 Python3 is already installed on unubtu (at least on ubuntu18), here is what you should run before installing MMVT:
 * sudo apt install python3-distutils python3-testresources python3-tk
